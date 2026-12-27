@@ -1,34 +1,93 @@
 {
   "schema_version": "1.2.0",
   "corpus_name": "Meridian Financial & Geopolitical Condensed Word-Lexicon",
-  "total_retained_financial_records": 244,
-  "scanned_enwiki_articles": 8442,
-  "purged_non_financial_articles": 8316,
-  "atom_token_compression_savings_pct": 25.25,
+  "total_retained_financial_records": 439,
+  "scanned_enwiki_articles": 488,
+  "purged_non_financial_articles": 0,
+  "atom_token_compression_savings_pct": 23.5,
   "pillar_distribution": {
-    "BankingAndMarketInfrastructure": 16,
-    "CentralBanksAndMonetaryPolicy": 37,
-    "CommoditiesAndPhysicalMaterials": 49,
-    "GeopoliticsAndSovereignMacro": 46,
-    "GlobalFinancialRegulation": 22,
-    "ListedCorporationsAndFortune500": 51,
-    "QuantStrategiesAndMicrostructure": 23
+    "BankingAndMarketInfrastructure": 28,
+    "CentralBanksAndMonetaryPolicy": 55,
+    "CommoditiesAndPhysicalMaterials": 67,
+    "GeopoliticsAndSovereignMacro": 66,
+    "GlobalFinancialRegulation": 35,
+    "ListedCorporationsAndFortune500": 139,
+    "QuantStrategiesAndMicrostructure": 49
   },
   "ticker_to_doc_ids": {
+    "005930.KS": [
+      "finlex_46445426"
+    ],
+    "0388.HK": [
+      "finlex_378691"
+    ],
+    "2222.SR": [
+      "finlex_290527"
+    ],
+    "AA": [
+      "finlex_904"
+    ],
+    "AALI.JK": [
+      "finlex_57561"
+    ],
     "AAPL": [
       "finlex_856"
+    ],
+    "ABBV": [
+      "finlex_37665564"
+    ],
+    "ABNB": [
+      "finlex_32058290"
+    ],
+    "ABT": [
+      "finlex_488730"
+    ],
+    "ACWI": [
+      "finlex_22833742",
+      "finlex_2206608",
+      "finlex_33853117"
     ],
     "ADBE": [
       "finlex_1955"
     ],
+    "ADP": [
+      "finlex_c_2411804460"
+    ],
+    "ADRO.JK": [
+      "finlex_5987"
+    ],
+    "AGG": [
+      "finlex_734434"
+    ],
     "ALB": [
       "finlex_17561"
+    ],
+    "ALI=F": [
+      "finlex_904"
     ],
     "AMD": [
       "finlex_c_505389850"
     ],
+    "AMGN": [
+      "finlex_932897"
+    ],
+    "AMT": [
+      "finlex_12207828"
+    ],
     "AMZN": [
       "finlex_90451"
+    ],
+    "AON": [
+      "finlex_2405"
+    ],
+    "APD": [
+      "finlex_1945604"
+    ],
+    "APO": [
+      "finlex_13724354"
+    ],
+    "ASII.JK": [
+      "finlex_1929321"
     ],
     "ASML": [
       "finlex_c_2243306594"
@@ -42,11 +101,17 @@
     "AVGO": [
       "finlex_6896005"
     ],
+    "AXP": [
+      "finlex_326512"
+    ],
     "BA": [
       "finlex_18933266"
     ],
     "BAC": [
       "finlex_347756"
+    ],
+    "BAFIN": [
+      "finlex_10034181"
     ],
     "BBCA.JK": [
       "finlex_5101660",
@@ -56,14 +121,24 @@
       "finlex_4474850"
     ],
     "BDI": [
-      "finlex_24849"
+      "finlex_3784265",
+      "finlex_24849",
+      "finlex_33873"
+    ],
+    "BDRY": [
+      "finlex_3784265"
     ],
     "BHP": [
+      "finlex_200825",
       "finlex_145352"
     ],
     "BIS": [
       "finlex_38055",
+      "finlex_1291335",
       "finlex_27403620"
+    ],
+    "BKLN": [
+      "finlex_18168380"
     ],
     "BLK": [
       "finlex_2152506"
@@ -71,8 +146,23 @@
     "BMRI.JK": [
       "finlex_700143"
     ],
+    "BSX": [
+      "finlex_1313984"
+    ],
     "BTC-USD": [
-      "finlex_28249265"
+      "finlex_28249265",
+      "finlex_13681",
+      "finlex_1421793",
+      "finlex_5693885"
+    ],
+    "BTU": [
+      "finlex_5987"
+    ],
+    "BUND": [
+      "finlex_274294"
+    ],
+    "BX": [
+      "finlex_885066"
     ],
     "BZ=F": [
       "finlex_1150532",
@@ -87,14 +177,32 @@
     "CAT": [
       "finlex_668125"
     ],
+    "CB": [
+      "finlex_1171728"
+    ],
+    "CBOE": [
+      "finlex_9175348"
+    ],
     "CC=F": [
       "finlex_54229"
     ],
     "CCJ": [
       "finlex_31743"
     ],
+    "CDNS": [
+      "finlex_11678999"
+    ],
+    "CDS": [
+      "finlex_17686310"
+    ],
+    "CFPB": [
+      "finlex_30814208"
+    ],
     "CFTC": [
       "finlex_c_1966872250"
+    ],
+    "CL": [
+      "finlex_235526"
     ],
     "CL=F": [
       "finlex_411315",
@@ -103,9 +211,16 @@
       "finlex_29005",
       "finlex_797304"
     ],
+    "CMBS": [
+      "finlex_2099456"
+    ],
+    "CMCSA": [
+      "finlex_303749"
+    ],
     "CME": [
       "finlex_351631",
       "finlex_7492859",
+      "finlex_c_1850965614",
       "finlex_447844",
       "finlex_39148522"
     ],
@@ -116,7 +231,11 @@
       "finlex_446056"
     ],
     "CPI": [
-      "finlex_217152"
+      "finlex_217152",
+      "finlex_700316",
+      "finlex_153390",
+      "finlex_603304",
+      "finlex_26818"
     ],
     "CRM": [
       "finlex_2420207"
@@ -124,25 +243,109 @@
     "CSCO": [
       "finlex_51746"
     ],
+    "CSX": [
+      "finlex_1199246"
+    ],
+    "CT=F": [
+      "finlex_36806"
+    ],
+    "CTA": [
+      "finlex_6597175"
+    ],
+    "CVS": [
+      "finlex_10377597"
+    ],
     "CVX": [
       "finlex_284749"
+    ],
+    "CWB": [
+      "finlex_1491847"
+    ],
+    "D05.SI": [
+      "finlex_287792"
+    ],
+    "DBMF": [
+      "finlex_6597175"
+    ],
+    "DDOG": [
+      "finlex_40075229"
+    ],
+    "DE": [
+      "finlex_c_2367124506"
+    ],
+    "DHR": [
+      "finlex_2339177"
+    ],
+    "DIS": [
+      "finlex_37398"
+    ],
+    "DTCC": [
+      "finlex_928121"
+    ],
+    "DUK": [
+      "finlex_1711438"
     ],
     "DXY": [
       "finlex_317064",
       "finlex_395888",
+      "finlex_628925",
       "finlex_10819",
+      "finlex_2206608",
+      "finlex_1196634",
+      "finlex_1307966",
       "finlex_35988632",
+      "finlex_1277018",
+      "finlex_3606600",
+      "finlex_2299695",
       "finlex_1817091",
+      "finlex_341993",
       "finlex_64489",
+      "finlex_28897",
       "finlex_48113",
-      "finlex_55551"
+      "finlex_55551",
+      "finlex_2911169",
+      "finlex_33873"
+    ],
+    "EEM": [
+      "finlex_32079419"
+    ],
+    "EMB": [
+      "finlex_17686310"
+    ],
+    "EOG": [
+      "finlex_4846353"
+    ],
+    "EQIX": [
+      "finlex_2420169"
+    ],
+    "ESMA": [
+      "finlex_30554781"
     ],
     "ETH-USD": [
       "finlex_41754003"
     ],
     "EUR/USD": [
+      "finlex_749262",
+      "finlex_1227223",
+      "finlex_274294",
+      "finlex_3854196",
       "finlex_9474",
+      "finlex_c_3550963250",
+      "finlex_1196634",
+      "finlex_1277018",
       "finlex_48113"
+    ],
+    "EWH": [
+      "finlex_378691"
+    ],
+    "EWJ": [
+      "finlex_191354"
+    ],
+    "EWS": [
+      "finlex_840432"
+    ],
+    "FCA": [
+      "finlex_27734710"
     ],
     "FCX": [
       "finlex_125293",
@@ -150,6 +353,9 @@
     ],
     "FDIC": [
       "finlex_164394"
+    ],
+    "FDX": [
+      "finlex_77543"
     ],
     "FED": [
       "finlex_392350",
@@ -160,7 +366,10 @@
     ],
     "FEDFUNDS": [
       "finlex_768158",
-      "finlex_593155"
+      "finlex_593155",
+      "finlex_1168198",
+      "finlex_153390",
+      "finlex_607593"
     ],
     "FINRA": [
       "finlex_12481308"
@@ -176,15 +385,31 @@
       "finlex_35988632",
       "finlex_679421"
     ],
+    "FSB": [
+      "finlex_22263201"
+    ],
+    "FTNT": [
+      "finlex_2093911"
+    ],
     "GBP/USD": [
-      "finlex_4484"
+      "finlex_4484",
+      "finlex_27734710"
     ],
     "GC=F": [
       "finlex_2697304"
     ],
+    "GD": [
+      "finlex_52108"
+    ],
+    "GE": [
+      "finlex_633389"
+    ],
     "GLD": [
       "finlex_2697304",
       "finlex_37412"
+    ],
+    "GLNCY": [
+      "finlex_24580536"
     ],
     "GOOG": [
       "finlex_47489893"
@@ -193,19 +418,42 @@
       "finlex_47489893"
     ],
     "GS": [
-      "finlex_335244"
+      "finlex_335244",
+      "finlex_26200645"
+    ],
+    "HD": [
+      "finlex_c_1004982614"
+    ],
+    "HE=F": [
+      "finlex_c_3672243128"
     ],
     "HG=F": [
       "finlex_125293",
       "finlex_223968"
     ],
+    "HO=F": [
+      "finlex_1242478"
+    ],
+    "HON": [
+      "finlex_225721"
+    ],
+    "HSBC": [
+      "finlex_322572"
+    ],
+    "HYG": [
+      "finlex_316732"
+    ],
     "IBKR": [
       "finlex_44614066"
+    ],
+    "IBM": [
+      "finlex_40379651"
     ],
     "ICE": [
       "finlex_7429730",
       "finlex_21560",
-      "finlex_12057894"
+      "finlex_12057894",
+      "finlex_9175348"
     ],
     "IDX": [
       "finlex_c_2501117671",
@@ -215,22 +463,51 @@
       "finlex_469008"
     ],
     "IMF": [
-      "finlex_15251"
+      "finlex_15251",
+      "finlex_28897"
     ],
     "INCO.JK": [
       "finlex_21274"
     ],
+    "INDA": [
+      "finlex_439958"
+    ],
     "INTC": [
       "finlex_14617"
+    ],
+    "INTU": [
+      "finlex_1184796"
+    ],
+    "IWM": [
+      "finlex_18499106",
+      "finlex_c_535820986"
+    ],
+    "JAAA": [
+      "finlex_18168380"
     ],
     "JNJ": [
       "finlex_166826"
     ],
+    "JPM": [
+      "finlex_26200645"
+    ],
     "KC=F": [
       "finlex_604727"
     ],
+    "KKR": [
+      "finlex_435598"
+    ],
+    "KLAC": [
+      "finlex_3168991"
+    ],
     "KO": [
       "finlex_914869"
+    ],
+    "LE=F": [
+      "finlex_63871140"
+    ],
+    "LIN": [
+      "finlex_1922948"
     ],
     "LLY": [
       "finlex_758905"
@@ -238,17 +515,65 @@
     "LMT": [
       "finlex_66527"
     ],
+    "LQD": [
+      "finlex_316732"
+    ],
+    "LRCX": [
+      "finlex_4841974"
+    ],
+    "LSEG": [
+      "finlex_197867"
+    ],
     "MA": [
       "finlex_378791"
+    ],
+    "MBB": [
+      "finlex_1194185"
     ],
     "MBS": [
       "finlex_7235622"
     ],
+    "MC.PA": [
+      "finlex_858708"
+    ],
+    "MCD": [
+      "finlex_2480627"
+    ],
+    "MCHP": [
+      "finlex_4504149"
+    ],
+    "MCO": [
+      "finlex_863660"
+    ],
+    "MDLZ": [
+      "finlex_37231747"
+    ],
+    "MDT": [
+      "finlex_1012668"
+    ],
     "MIFID": [
       "finlex_c_916771474"
     ],
+    "MMC": [
+      "finlex_8609564"
+    ],
+    "MMM": [
+      "finlex_7664801"
+    ],
+    "MNA": [
+      "finlex_c_2619354690"
+    ],
+    "MOS": [
+      "finlex_56509"
+    ],
     "MP": [
       "finlex_145440"
+    ],
+    "MPC": [
+      "finlex_1209923"
+    ],
+    "MRK": [
+      "finlex_30874304"
     ],
     "MS": [
       "finlex_74384"
@@ -257,13 +582,16 @@
       "finlex_19001"
     ],
     "MTUM": [
+      "finlex_56143259",
       "finlex_2920691"
     ],
     "NDAQ": [
       "finlex_12825230",
       "finlex_23550923",
+      "finlex_c_1850965614",
       "finlex_21559",
       "finlex_12057894",
+      "finlex_9175348",
       "finlex_39148522"
     ],
     "NEM": [
@@ -276,11 +604,35 @@
       "finlex_832128",
       "finlex_22131"
     ],
+    "NKE": [
+      "finlex_18998781"
+    ],
+    "NOC": [
+      "finlex_216886"
+    ],
+    "NOW": [
+      "finlex_31830044"
+    ],
+    "NTR": [
+      "finlex_56509"
+    ],
     "NVDA": [
       "finlex_39120"
     ],
+    "NVO": [
+      "finlex_c_4030546902"
+    ],
+    "NZD/USD": [
+      "finlex_573043"
+    ],
     "O": [
       "finlex_417044"
+    ],
+    "OAT": [
+      "finlex_749262"
+    ],
+    "OCC": [
+      "finlex_1184385"
     ],
     "OJK": [
       "finlex_c_2501117671"
@@ -288,20 +640,39 @@
     "ORCL": [
       "finlex_22591"
     ],
+    "OXY": [
+      "finlex_733451"
+    ],
     "PA=F": [
       "finlex_23319"
     ],
+    "PCE": [
+      "finlex_1168198"
+    ],
     "PEP": [
       "finlex_1213210"
+    ],
+    "PFE": [
+      "finlex_62304"
+    ],
+    "PG": [
+      "finlex_19629560"
+    ],
+    "PGR": [
+      "finlex_685222"
     ],
     "PL=F": [
       "finlex_23324"
     ],
     "PLD": [
+      "finlex_39111480",
       "finlex_417044"
     ],
     "PLTR": [
       "finlex_c_3837004934"
+    ],
+    "PPI": [
+      "finlex_603304"
     ],
     "QCOM": [
       "finlex_256913"
@@ -311,17 +682,53 @@
     ],
     "QQQ": [
       "finlex_2484768",
+      "finlex_1822603",
       "finlex_21559",
-      "finlex_1137949"
+      "finlex_1137949",
+      "finlex_1869136"
+    ],
+    "QUAL": [
+      "finlex_56143259"
+    ],
+    "RB=F": [
+      "finlex_23639"
+    ],
+    "REGN": [
+      "finlex_5617513"
     ],
     "RIO": [
-      "finlex_145352"
+      "finlex_145352",
+      "finlex_c_3003784773"
+    ],
+    "RTX": [
+      "finlex_63554945"
+    ],
+    "SAP": [
+      "finlex_276773"
+    ],
+    "SB=F": [
+      "finlex_27712"
+    ],
+    "SBUX": [
+      "finlex_178771"
+    ],
+    "SCHW": [
+      "finlex_1168160"
     ],
     "SDR": [
       "finlex_15251"
     ],
+    "SEBI": [
+      "finlex_439958"
+    ],
     "SEC": [
       "finlex_c_3450798330"
+    ],
+    "SGX": [
+      "finlex_840432"
+    ],
+    "SHW": [
+      "finlex_2324724"
     ],
     "SHY": [
       "finlex_469008"
@@ -329,47 +736,128 @@
     "SI=F": [
       "finlex_3992138"
     ],
+    "SIE.DE": [
+      "finlex_168632"
+    ],
+    "SIPC": [
+      "finlex_1710990"
+    ],
+    "SLB": [
+      "finlex_c_3098898677"
+    ],
     "SLV": [
       "finlex_3992138"
     ],
+    "SNOW": [
+      "finlex_47443042"
+    ],
+    "SNPS": [
+      "finlex_424893"
+    ],
+    "SO": [
+      "finlex_198072"
+    ],
     "SOFR": [
+      "finlex_628925",
       "finlex_768158",
       "finlex_517416",
       "finlex_c_2845591296"
     ],
+    "SOL-USD": [
+      "finlex_68695418"
+    ],
+    "SONY": [
+      "finlex_26989"
+    ],
+    "SPGI": [
+      "finlex_651269"
+    ],
     "SPX": [
+      "finlex_c_881058735",
       "finlex_161947",
       "finlex_113515",
+      "finlex_193717",
+      "finlex_203523",
+      "finlex_19283335",
       "finlex_250251",
       "finlex_12594",
+      "finlex_10163132",
       "finlex_4017931",
+      "finlex_2299695",
       "finlex_67031",
       "finlex_11420440",
-      "finlex_55551"
+      "finlex_5740025",
+      "finlex_55551",
+      "finlex_1533070"
     ],
     "SPY": [
       "finlex_2484768",
+      "finlex_1056980",
+      "finlex_22833742",
+      "finlex_163062",
+      "finlex_1822603",
+      "finlex_928121",
       "finlex_8307819",
+      "finlex_4438311",
+      "finlex_3459630",
+      "finlex_180855",
       "finlex_3047554",
+      "finlex_c_1665620415",
       "finlex_14013014",
+      "finlex_734434",
       "finlex_21560",
+      "finlex_2183186",
       "finlex_2727698",
+      "finlex_5461800",
+      "finlex_c_535820986",
       "finlex_934837",
+      "finlex_1421793",
+      "finlex_948888",
       "finlex_1137949",
-      "finlex_148633"
+      "finlex_5693885",
+      "finlex_148633",
+      "finlex_1869136"
     ],
     "SQM": [
       "finlex_17561"
     ],
+    "SYK": [
+      "finlex_360041"
+    ],
+    "T": [
+      "finlex_17555269"
+    ],
+    "TECK": [
+      "finlex_34420"
+    ],
+    "TGT": [
+      "finlex_18581242"
+    ],
+    "TINS.JK": [
+      "finlex_30042"
+    ],
     "TIP": [
-      "finlex_217152"
+      "finlex_217152",
+      "finlex_26818"
     ],
     "TLKM.JK": [
       "finlex_1101488"
     ],
     "TLT": [
+      "finlex_48847",
+      "finlex_700316",
+      "finlex_c_3355096709",
       "finlex_469008",
       "finlex_547742"
+    ],
+    "TM": [
+      "finlex_30984"
+    ],
+    "TMO": [
+      "finlex_9814285"
+    ],
+    "TMUS": [
+      "finlex_20563054"
     ],
     "TSLA": [
       "finlex_5533631"
@@ -377,14 +865,29 @@
     "TSM": [
       "finlex_463574"
     ],
+    "TXN": [
+      "finlex_47768"
+    ],
+    "UBS": [
+      "finlex_25866628"
+    ],
     "UNG": [
       "finlex_22131"
     ],
     "UNH": [
       "finlex_1845551"
     ],
+    "UNP": [
+      "finlex_914925"
+    ],
     "URA": [
       "finlex_31743"
+    ],
+    "USD/AED": [
+      "finlex_9513775"
+    ],
+    "USD/BRL": [
+      "finlex_917127"
     ],
     "USD/CAD": [
       "finlex_3230405"
@@ -393,15 +896,49 @@
       "finlex_2332769"
     ],
     "USD/CNH": [
+      "finlex_1307966",
       "finlex_48906"
+    ],
+    "USD/HKD": [
+      "finlex_476255"
+    ],
+    "USD/IDR": [
+      "finlex_262233"
+    ],
+    "USD/INR": [
+      "finlex_277069"
     ],
     "USD/JPY": [
       "finlex_188155",
-      "finlex_7601602"
+      "finlex_7601602",
+      "finlex_1196634",
+      "finlex_38393",
+      "finlex_341993",
+      "finlex_191354"
+    ],
+    "USD/KRW": [
+      "finlex_262233",
+      "finlex_1138173"
+    ],
+    "USD/MYR": [
+      "finlex_545677"
+    ],
+    "USD/NOK": [
+      "finlex_1256958"
+    ],
+    "USD/SAR": [
+      "finlex_2474012"
+    ],
+    "USD/SEK": [
+      "finlex_18932345"
     ],
     "USD/SGD": [
       "finlex_287797",
       "finlex_59570"
+    ],
+    "USD/THB": [
+      "finlex_262233",
+      "finlex_749269"
     ],
     "USO": [
       "finlex_797304"
@@ -412,7 +949,15 @@
       "finlex_517416"
     ],
     "UST10Y": [
-      "finlex_10819"
+      "finlex_48847",
+      "finlex_10819",
+      "finlex_193717",
+      "finlex_c_3355096709",
+      "finlex_1194185",
+      "finlex_2299695"
+    ],
+    "UST2Y": [
+      "finlex_607593"
     ],
     "UST2Y10Y": [
       "finlex_4017931",
@@ -426,23 +971,52 @@
       "finlex_21274"
     ],
     "VIRT": [
+      "finlex_1056980",
       "finlex_23550923",
       "finlex_447844"
     ],
     "VIX": [
+      "finlex_c_881058735",
       "finlex_113515",
       "finlex_250251",
-      "finlex_253568"
+      "finlex_10163132",
+      "finlex_253568",
+      "finlex_c_1665620415",
+      "finlex_2183186",
+      "finlex_5740025",
+      "finlex_1561053",
+      "finlex_1533070"
+    ],
+    "VLO": [
+      "finlex_306926"
+    ],
+    "VLUE": [
+      "finlex_56143259",
+      "finlex_18499106"
     ],
     "VNQ": [
+      "finlex_2899731",
+      "finlex_2099456",
       "finlex_3481010",
       "finlex_417044"
+    ],
+    "VRTX": [
+      "finlex_1913376"
     ],
     "WB": [
       "finlex_c_620902154"
     ],
+    "WFC": [
+      "finlex_16597487"
+    ],
     "WMT": [
       "finlex_33589"
+    ],
+    "WOOD": [
+      "finlex_59399"
+    ],
+    "WY": [
+      "finlex_59399"
     ],
     "XAG-USD": [
       "finlex_3992138"
@@ -453,20 +1027,37 @@
       "finlex_37412"
     ],
     "XAU-USD": [
-      "finlex_2697304"
+      "finlex_32079419",
+      "finlex_2697304",
+      "finlex_19283335",
+      "finlex_13681",
+      "finlex_3606600",
+      "finlex_26818",
+      "finlex_2911169"
     ],
     "XLF": [
+      "finlex_c_881058735",
+      "finlex_1291335",
       "finlex_27403620",
+      "finlex_30814208",
       "finlex_c_157288638",
-      "finlex_164397"
+      "finlex_22263201",
+      "finlex_164397",
+      "finlex_1184385",
+      "finlex_26200645"
+    ],
+    "XLI": [
+      "finlex_5461800"
     ],
     "XLRE": [
+      "finlex_2899731",
       "finlex_3481010"
     ],
     "XOM": [
       "finlex_18848197"
     ],
     "ZC=F": [
+      "finlex_608623",
       "finlex_20656228"
     ],
     "ZS=F": [
@@ -476,8 +1067,14 @@
       "finlex_36858"
     ]
   },
-  "inverted_lexicon_term_count": 1422,
+  "inverted_lexicon_term_count": 2205,
   "inverted_lexicon": {
+    "005930": [
+      "finlex_46445426"
+    ],
+    "0388": [
+      "finlex_378691"
+    ],
     "112th": [
       "enwiki_1094"
     ],
@@ -487,6 +1084,9 @@
     "1667": [
       "enwiki_15614"
     ],
+    "1668": [
+      "finlex_18932345"
+    ],
     "166th": [
       "enwiki_10702"
     ],
@@ -495,6 +1095,9 @@
     ],
     "1745": [
       "enwiki_15614"
+    ],
+    "1800": [
+      "finlex_749262"
     ],
     "1847": [
       "enwiki_2729"
@@ -508,6 +1111,9 @@
     "1892": [
       "finlex_914869"
     ],
+    "18th": [
+      "finlex_932897"
+    ],
     "1904": [
       "finlex_1797740"
     ],
@@ -520,14 +1126,29 @@
     "1926": [
       "finlex_161947"
     ],
+    "1929": [
+      "finlex_19283335"
+    ],
+    "1937": [
+      "finlex_685222"
+    ],
     "1938": [
       "enwiki_2729"
+    ],
+    "1939": [
+      "finlex_19283335"
+    ],
+    "1940": [
+      "finlex_2480627"
     ],
     "1945": [
       "enwiki_6639"
     ],
     "1946": [
       "finlex_627769"
+    ],
+    "1952": [
+      "finlex_2474012"
     ],
     "1953": [
       "finlex_1838387",
@@ -545,6 +1166,10 @@
     "1979": [
       "finlex_378791"
     ],
+    "1985": [
+      "finlex_885066",
+      "finlex_341993"
+    ],
     "1987": [
       "finlex_1797740"
     ],
@@ -554,6 +1179,12 @@
     "1990": [
       "enwiki_11934"
     ],
+    "1992": [
+      "finlex_607593"
+    ],
+    "1997": [
+      "finlex_262233"
+    ],
     "1998": [
       "finlex_679421"
     ],
@@ -561,23 +1192,38 @@
       "finlex_67031"
     ],
     "2004": [
+      "finlex_1291335",
       "finlex_c_916771474"
+    ],
+    "2005": [
+      "finlex_9175348"
     ],
     "2006": [
       "finlex_679379"
     ],
+    "2007": [
+      "finlex_c_881058735"
+    ],
     "2008": [
+      "finlex_c_881058735",
       "finlex_27403620"
+    ],
+    "2013": [
+      "finlex_651269"
     ],
     "2014": [
       "enwiki_10702"
     ],
     "2016": [
-      "finlex_378791"
+      "finlex_378791",
+      "finlex_651269"
     ],
     "2026": [
       "finlex_161947",
       "enwiki_3698"
+    ],
+    "2222": [
+      "finlex_290527"
     ],
     "2nd": [
       "enwiki_2634",
@@ -595,6 +1241,9 @@
     "600": [
       "enwiki_6639"
     ],
+    "619": [
+      "finlex_26200645"
+    ],
     "69th": [
       "enwiki_9339"
     ],
@@ -604,30 +1253,63 @@
     "900": [
       "finlex_59570"
     ],
+    "aali": [
+      "finlex_57561"
+    ],
     "aapl": [
       "finlex_856"
+    ],
+    "abbott": [
+      "finlex_488730"
+    ],
+    "abbr": [
+      "finlex_749269"
     ],
     "abbreviated": [
       "finlex_317064",
       "finlex_347756",
+      "finlex_733451",
+      "finlex_191354",
       "enwiki_11934"
     ],
     "abbreviation": [
+      "finlex_32058290",
+      "finlex_17555269",
       "finlex_28249265",
       "finlex_41754003"
+    ],
+    "abbv": [
+      "finlex_37665564"
+    ],
+    "abbvie": [
+      "finlex_37665564"
+    ],
+    "abnb": [
+      "finlex_32058290"
     ],
     "about": [
       "enwiki_3205",
       "enwiki_4169",
       "enwiki_9381"
     ],
+    "abt": [
+      "finlex_488730"
+    ],
     "abundant": [
       "enwiki_5195"
     ],
     "accelerating": [
-      "enwiki_13681"
+      "finlex_13681"
+    ],
+    "accord": [
+      "finlex_1277018",
+      "finlex_341993"
+    ],
+    "according": [
+      "finlex_6597175"
     ],
     "account": [
+      "finlex_48847",
       "finlex_37412"
     ],
     "accounting": [
@@ -652,8 +1334,16 @@
     "action": [
       "finlex_7235622"
     ],
+    "active": [
+      "finlex_3459630"
+    ],
     "activities": [
       "enwiki_12181"
+    ],
+    "acwi": [
+      "finlex_22833742",
+      "finlex_2206608",
+      "finlex_33853117"
     ],
     "adaptive": [
       "enwiki_3205"
@@ -664,12 +1354,24 @@
     "addition": [
       "enwiki_4169"
     ],
+    "adjusted": [
+      "finlex_948888"
+    ],
     "adobe": [
       "finlex_1955"
+    ],
+    "adp": [
+      "finlex_c_2411804460"
+    ],
+    "adro": [
+      "finlex_5987"
     ],
     "advanced": [
       "finlex_c_505389850",
       "enwiki_5195"
+    ],
+    "aed": [
+      "finlex_9513775"
     ],
     "aelian": [
       "enwiki_2634"
@@ -678,7 +1380,10 @@
       "enwiki_2634"
     ],
     "aerospace": [
-      "finlex_66527"
+      "finlex_633389",
+      "finlex_66527",
+      "finlex_216886",
+      "finlex_63554945"
     ],
     "afghanistan": [
       "enwiki_9895"
@@ -687,11 +1392,14 @@
       "enwiki_5452"
     ],
     "african": [
+      "finlex_2206608",
+      "finlex_57561",
       "enwiki_5483",
       "enwiki_11516"
     ],
     "after": [
       "finlex_27403620",
+      "finlex_10163132",
       "enwiki_4924"
     ],
     "against": [
@@ -706,15 +1414,21 @@
       "enwiki_5602"
     ],
     "agency": [
+      "finlex_30814208",
+      "finlex_30554781",
       "finlex_15251"
     ],
     "ages": [
       "enwiki_14971"
     ],
+    "agg": [
+      "finlex_734434"
+    ],
     "aggregate": [
       "enwiki_9307"
     ],
     "agreement": [
+      "finlex_341993",
       "finlex_517416"
     ],
     "agriculture": [
@@ -725,9 +1439,20 @@
       "enwiki_13399"
     ],
     "air": [
+      "finlex_1945604",
+      "finlex_32058290",
       "enwiki_1942",
       "enwiki_4924",
       "enwiki_8540"
+    ],
+    "airbed": [
+      "finlex_32058290"
+    ],
+    "airbnb": [
+      "finlex_32058290"
+    ],
+    "aircraft": [
+      "finlex_633389"
     ],
     "airline": [
       "enwiki_1942"
@@ -753,16 +1478,29 @@
     "alberta": [
       "enwiki_1841"
     ],
+    "alcohol": [
+      "finlex_608623"
+    ],
+    "algorithm": [
+      "finlex_180855"
+    ],
     "algorithmic": [
       "finlex_2484768",
       "finlex_23550923"
+    ],
+    "ali": [
+      "finlex_904"
     ],
     "all": [
       "finlex_317064",
       "finlex_463574"
     ],
     "allocation": [
+      "finlex_22833742",
       "finlex_3047554"
+    ],
+    "allows": [
+      "finlex_1561053"
     ],
     "alloy": [
       "enwiki_3292",
@@ -779,6 +1517,7 @@
       "enwiki_12257"
     ],
     "alternative": [
+      "finlex_885066",
       "finlex_12825230"
     ],
     "although": [
@@ -787,15 +1526,18 @@
       "enwiki_11516"
     ],
     "aluminium": [
-      "enwiki_904",
+      "finlex_904",
       "enwiki_3251",
       "enwiki_3760"
     ],
     "aluminum": [
-      "enwiki_904"
+      "finlex_904"
     ],
     "amazon": [
       "finlex_90451"
+    ],
+    "amazonian": [
+      "finlex_38393"
     ],
     "ambient": [
       "enwiki_4924"
@@ -812,43 +1554,57 @@
       "enwiki_9339"
     ],
     "american": [
+      "finlex_7664801",
+      "finlex_488730",
+      "finlex_37665564",
       "finlex_1955",
+      "finlex_32058290",
       "finlex_161947",
       "finlex_47489893",
+      "finlex_904",
       "finlex_90451",
+      "finlex_326512",
+      "finlex_12207828",
+      "finlex_932897",
+      "finlex_13724354",
       "finlex_856",
       "finlex_1797740",
+      "finlex_17555269",
       "finlex_1838387",
       "finlex_2152506",
+      "finlex_885066",
       "finlex_18933266",
+      "finlex_1313984",
       "finlex_6896005",
-      "finlex_668125",
-      "finlex_284749",
-      "finlex_351631",
-      "finlex_51746",
-      "finlex_207299",
-      "finlex_319730",
-      "finlex_446056",
-      "finlex_758905",
-      "finlex_47059276",
-      "finlex_18848197",
-      "finlex_588316",
-      "finlex_679379",
-      "finlex_335244",
-      "finlex_14617"
+      "finlex_11678999",
+      "finlex_668125"
     ],
     "amex": [
+      "finlex_326512",
       "enwiki_1488"
     ],
+    "amgen": [
+      "finlex_932897"
+    ],
+    "amgn": [
+      "finlex_932897"
+    ],
     "among": [
+      "finlex_1822603",
       "finlex_2697304",
       "enwiki_9895"
     ],
     "amp": [
       "enwiki_2070"
     ],
+    "amt": [
+      "finlex_12207828"
+    ],
     "amzn": [
       "finlex_90451"
+    ],
+    "analysis": [
+      "finlex_734434"
     ],
     "ancient": [
       "finlex_17561",
@@ -863,25 +1619,68 @@
     "anthropological": [
       "enwiki_4620"
     ],
+    "any": [
+      "finlex_1242478"
+    ],
+    "aon": [
+      "finlex_2405"
+    ],
+    "apd": [
+      "finlex_1945604"
+    ],
+    "apo": [
+      "finlex_13724354"
+    ],
     "apocalyptic": [
       "enwiki_12283"
+    ],
+    "apollo": [
+      "finlex_13724354"
+    ],
+    "apparel": [
+      "finlex_18998781"
     ],
     "apple": [
       "finlex_856"
     ],
+    "applications": [
+      "finlex_40075229",
+      "finlex_2183186"
+    ],
     "applied": [
       "finlex_411315"
     ],
+    "approach": [
+      "finlex_56143259"
+    ],
     "april": [
-      "finlex_1797740"
+      "finlex_1797740",
+      "finlex_277069"
+    ],
+    "arab": [
+      "finlex_9513775"
+    ],
+    "arabia": [
+      "finlex_2474012"
+    ],
+    "arabian": [
+      "finlex_290527"
     ],
     "arabic": [
+      "finlex_290527",
+      "finlex_2474012",
       "finlex_29323"
+    ],
+    "aramco": [
+      "finlex_290527"
     ],
     "arb": [
       "finlex_1137949"
     ],
     "arbitrage": [
+      "finlex_1491847",
+      "finlex_c_3355096709",
+      "finlex_c_2619354690",
       "finlex_1137949"
     ],
     "archaeological": [
@@ -894,10 +1693,20 @@
     "area": [
       "enwiki_10883"
     ],
+    "arise": [
+      "finlex_1533070"
+    ],
+    "arm": [
+      "finlex_1227223"
+    ],
     "armenia": [
       "enwiki_1094"
     ],
+    "armonk": [
+      "finlex_40379651"
+    ],
     "around": [
+      "finlex_36806",
       "enwiki_5391"
     ],
     "arthur": [
@@ -906,18 +1715,37 @@
     ],
     "artificial": [
       "finlex_24849",
+      "finlex_47443042",
       "finlex_29323"
+    ],
+    "ash": [
+      "finlex_56509"
     ],
     "asia": [
       "finlex_5101660",
       "finlex_62784"
     ],
+    "asian": [
+      "finlex_262233"
+    ],
+    "asii": [
+      "finlex_1929321"
+    ],
+    "ask": [
+      "finlex_1056980"
+    ],
     "asml": [
       "finlex_c_2243306594"
     ],
     "asset": [
+      "finlex_13724354",
+      "finlex_163062",
       "finlex_7601602",
-      "finlex_14013014"
+      "finlex_18499106",
+      "finlex_14013014",
+      "finlex_1194185",
+      "finlex_948888",
+      "finlex_6597175"
     ],
     "assets": [
       "enwiki_14412"
@@ -925,13 +1753,25 @@
     "assumption": [
       "finlex_14013014"
     ],
+    "astra": [
+      "finlex_1929321"
+    ],
+    "atc": [
+      "finlex_12207828"
+    ],
+    "athletic": [
+      "finlex_18998781"
+    ],
     "atomic": [
+      "finlex_24580536",
       "finlex_125293",
       "finlex_17561",
       "finlex_21274",
       "finlex_23319",
       "finlex_23324",
+      "finlex_30042",
       "finlex_31743",
+      "finlex_34420",
       "enwiki_8102"
     ],
     "ats": [
@@ -951,8 +1791,16 @@
     "australia": [
       "finlex_492355"
     ],
+    "australian": [
+      "finlex_200825",
+      "finlex_59399"
+    ],
     "authority": [
+      "finlex_30554781",
+      "finlex_10034181",
+      "finlex_27734710",
       "finlex_12481308",
+      "finlex_476255",
       "finlex_c_2501117671",
       "finlex_287797",
       "finlex_492355",
@@ -961,76 +1809,130 @@
     "automated": [
       "finlex_2484768",
       "finlex_23550923",
+      "finlex_31830044",
       "finlex_39148522"
+    ],
+    "automatic": [
+      "finlex_c_2411804460"
+    ],
+    "automation": [
+      "finlex_225721",
+      "finlex_168632",
+      "finlex_424893"
     ],
     "automotive": [
       "finlex_5533631"
     ],
+    "avenue": [
+      "finlex_235526"
+    ],
+    "average": [
+      "finlex_603304",
+      "finlex_5693885",
+      "finlex_1869136"
+    ],
     "avgo": [
       "finlex_6896005"
     ],
+    "axp": [
+      "finlex_326512"
+    ],
     "bac": [
       "finlex_347756"
+    ],
+    "back": [
+      "finlex_17686310"
+    ],
+    "backed": [
+      "finlex_2099456",
+      "finlex_1194185"
+    ],
+    "baden": [
+      "finlex_276773"
+    ],
+    "bafin": [
+      "finlex_10034181"
     ],
     "balance": [
       "finlex_317064",
       "enwiki_4810",
       "enwiki_15382"
     ],
+    "baltic": [
+      "finlex_3784265"
+    ],
     "banca": [
       "enwiki_3960"
+    ],
+    "banco": [
+      "finlex_917127"
     ],
     "bang": [
       "enwiki_4116"
     ],
     "bank": [
+      "finlex_326512",
       "finlex_5101660",
       "finlex_38055",
       "finlex_700143",
       "finlex_347756",
       "finlex_3230405",
       "finlex_4484",
+      "finlex_749262",
       "finlex_188155",
+      "finlex_1138173",
+      "finlex_749269",
       "finlex_4474850",
+      "finlex_917127",
+      "finlex_545677",
+      "finlex_9513775",
       "finlex_207299",
+      "finlex_287792",
+      "finlex_274294",
       "finlex_9474",
       "finlex_335244",
+      "finlex_322572",
+      "finlex_1277018",
       "finlex_287797",
-      "finlex_48906",
-      "finlex_7235622",
-      "finlex_492355",
-      "finlex_2332769",
-      "finlex_c_620902154",
-      "enwiki_3960",
-      "enwiki_5666",
-      "enwiki_5598"
+      "finlex_1256958"
     ],
     "banker": [
       "finlex_679379",
       "finlex_774697"
     ],
     "banking": [
+      "finlex_1291335",
       "finlex_27403620",
+      "finlex_287792",
       "finlex_164397",
+      "finlex_476255",
       "finlex_74384"
     ],
     "bankingandmarketinfrastructure": [
       "finlex_28249265",
       "finlex_351631",
+      "finlex_1227223",
+      "finlex_18168380",
+      "finlex_316732",
+      "finlex_928121",
       "finlex_41754003",
+      "finlex_3854196",
+      "finlex_628925",
+      "finlex_378691",
       "finlex_3879756",
       "finlex_223968",
+      "finlex_197867",
+      "finlex_1194185",
       "finlex_21559",
       "finlex_21560",
       "finlex_517416",
+      "finlex_840432",
+      "finlex_68695418",
+      "finlex_191354",
       "enwiki_2070",
       "enwiki_3035",
       "enwiki_5391",
-      "enwiki_9082",
-      "enwiki_10333",
-      "enwiki_14130",
-      "enwiki_13945",
-      "enwiki_15123"
+      "enwiki_9082"
     ],
     "bankitalia": [
       "enwiki_3960"
@@ -1044,20 +1946,37 @@
       "finlex_768158"
     ],
     "banque": [
-      "finlex_3230405"
+      "finlex_3230405",
+      "finlex_749262"
     ],
     "based": [
+      "finlex_1945604",
       "finlex_28249265",
+      "finlex_885066",
       "finlex_207299",
       "finlex_319730",
+      "finlex_608623",
+      "finlex_3854196",
       "finlex_588316",
+      "finlex_52108",
+      "finlex_3168991",
+      "finlex_197867",
       "finlex_1100754",
+      "finlex_276773",
+      "finlex_2324724",
+      "finlex_840432",
+      "finlex_47443042",
+      "finlex_198072",
+      "finlex_360041",
       "finlex_1845551",
+      "finlex_306926",
+      "finlex_1913376",
       "enwiki_13399",
       "enwiki_10166",
       "enwiki_15368"
     ],
     "basel": [
+      "finlex_1291335",
       "finlex_27403620"
     ],
     "bauxite": [
@@ -1073,8 +1992,16 @@
     "bca": [
       "finlex_5101660"
     ],
+    "bcb": [
+      "finlex_917127"
+    ],
     "bdi": [
-      "finlex_24849"
+      "finlex_3784265",
+      "finlex_24849",
+      "finlex_33873"
+    ],
+    "bdry": [
+      "finlex_3784265"
     ],
     "bean": [
       "finlex_54229",
@@ -1084,12 +2011,16 @@
       "finlex_604727",
       "enwiki_7089"
     ],
+    "beaverton": [
+      "finlex_18998781"
+    ],
     "became": [
       "finlex_19001",
       "enwiki_6007"
     ],
     "bee": [
-      "finlex_1955"
+      "finlex_1955",
+      "finlex_32058290"
     ],
     "bei": [
       "finlex_3879756"
@@ -1100,6 +2031,12 @@
     "belarus": [
       "enwiki_3538"
     ],
+    "belgium": [
+      "finlex_3854196"
+    ],
+    "bellevue": [
+      "finlex_20563054"
+    ],
     "belonging": [
       "enwiki_13945"
     ],
@@ -1109,12 +2046,25 @@
     "benchmark": [
       "finlex_c_505389850",
       "finlex_c_2243306594",
+      "finlex_c_2411804460",
       "finlex_1150532",
       "finlex_c_1731291532",
       "finlex_c_1966872250",
+      "finlex_c_2367124506",
+      "finlex_c_3550963250",
+      "finlex_c_3355096709",
+      "finlex_c_1850965614",
       "finlex_c_2501117671",
+      "finlex_c_3672243128",
+      "finlex_c_1665620415",
+      "finlex_c_2619354690",
+      "finlex_c_4030546902",
       "finlex_c_3837004934",
+      "finlex_c_535820986",
+      "finlex_c_3003784773",
       "finlex_c_2845591296",
+      "finlex_c_3098898677",
+      "finlex_c_1004982614",
       "finlex_c_3450798330",
       "finlex_c_620902154"
     ],
@@ -1135,7 +2085,11 @@
       "finlex_1213210"
     ],
     "bhp": [
+      "finlex_200825",
       "finlex_145352"
+    ],
+    "bid": [
+      "finlex_1056980"
     ],
     "big": [
       "finlex_446056",
@@ -1145,11 +2099,23 @@
     "billion": [
       "enwiki_3698"
     ],
+    "biomedical": [
+      "finlex_1313984"
+    ],
+    "biopharmaceutical": [
+      "finlex_932897",
+      "finlex_1913376"
+    ],
     "biotechnology": [
-      "finlex_166826"
+      "finlex_1313984",
+      "finlex_2339177",
+      "finlex_166826",
+      "finlex_62304",
+      "finlex_5617513"
     ],
     "bis": [
       "finlex_38055",
+      "finlex_1291335",
       "finlex_27403620"
     ],
     "bitcoin": [
@@ -1161,14 +2127,22 @@
     "bitumen": [
       "enwiki_657"
     ],
+    "bkln": [
+      "finlex_18168380"
+    ],
     "black": [
+      "finlex_22833742",
       "finlex_113515",
+      "finlex_5987",
       "finlex_12825230",
       "enwiki_657",
       "enwiki_4913"
     ],
     "blackrock": [
       "finlex_2152506"
+    ],
+    "blackstone": [
+      "finlex_885066"
     ],
     "blended": [
       "enwiki_7147"
@@ -1180,19 +2154,29 @@
       "enwiki_10883"
     ],
     "blockchain": [
-      "finlex_41754003"
+      "finlex_41754003",
+      "finlex_68695418"
     ],
     "bmri": [
       "finlex_700143"
+    ],
+    "bnm": [
+      "finlex_545677"
     ],
     "boa": [
       "finlex_347756"
     ],
     "board": [
-      "finlex_392350"
+      "finlex_392350",
+      "finlex_22263201",
+      "finlex_439958"
     ],
     "boc": [
       "finlex_3230405"
+    ],
+    "body": [
+      "finlex_27734710",
+      "finlex_22263201"
     ],
     "boe": [
       "finlex_4484"
@@ -1205,6 +2189,15 @@
     ],
     "boj": [
       "finlex_188155"
+    ],
+    "bok": [
+      "finlex_1138173"
+    ],
+    "bokm": [
+      "finlex_1256958"
+    ],
+    "boll": [
+      "finlex_36806"
     ],
     "bonds": [
       "enwiki_15368"
@@ -1227,11 +2220,28 @@
       "finlex_35988632",
       "enwiki_2729"
     ],
+    "boston": [
+      "finlex_1313984",
+      "finlex_1913376"
+    ],
+    "bot": [
+      "finlex_749269"
+    ],
     "box": [
       "finlex_446056"
     ],
+    "brasil": [
+      "finlex_917127"
+    ],
     "brass": [
       "enwiki_3292"
+    ],
+    "brazil": [
+      "finlex_32079419",
+      "finlex_917127"
+    ],
+    "breakfast": [
+      "finlex_32058290"
     ],
     "brent": [
       "finlex_1150532"
@@ -1242,12 +2252,26 @@
     "brewed": [
       "finlex_604727"
     ],
+    "brics": [
+      "finlex_32079419"
+    ],
     "british": [
+      "finlex_322572",
+      "finlex_59399",
       "enwiki_3652",
       "enwiki_5473"
     ],
+    "brittle": [
+      "finlex_34420"
+    ],
+    "brl": [
+      "finlex_917127"
+    ],
     "broadcom": [
       "finlex_6896005"
+    ],
+    "broken": [
+      "finlex_200825"
     ],
     "brokerage": [
       "finlex_44614066"
@@ -1259,11 +2283,33 @@
       "enwiki_4169",
       "enwiki_4620"
     ],
+    "brownian": [
+      "finlex_203523"
+    ],
+    "brownish": [
+      "finlex_5987"
+    ],
+    "bsc": [
+      "finlex_1313984"
+    ],
+    "bsx": [
+      "finlex_1313984"
+    ],
     "btc": [
-      "finlex_28249265"
+      "finlex_28249265",
+      "finlex_13681",
+      "finlex_1421793",
+      "finlex_5693885"
+    ],
+    "btu": [
+      "finlex_5987"
     ],
     "bubble": [
       "enwiki_9021"
+    ],
+    "building": [
+      "finlex_168632",
+      "finlex_26989"
     ],
     "buildings": [
       "finlex_3481010"
@@ -1277,8 +2323,21 @@
     "bullion": [
       "finlex_3992138"
     ],
+    "bund": [
+      "finlex_274294"
+    ],
+    "bundesanstalt": [
+      "finlex_10034181"
+    ],
+    "bundesbank": [
+      "finlex_274294"
+    ],
     "bunsen": [
       "enwiki_4924"
+    ],
+    "bureau": [
+      "finlex_30814208",
+      "finlex_1184385"
     ],
     "burner": [
       "enwiki_4924"
@@ -1293,14 +2352,24 @@
       "enwiki_3698"
     ],
     "business": [
+      "finlex_1945604",
       "finlex_90451",
       "finlex_51746",
       "finlex_758905",
+      "finlex_77543",
+      "finlex_40379651",
+      "finlex_30874304",
+      "finlex_863660",
+      "finlex_31830044",
       "finlex_679421",
       "enwiki_9351"
     ],
     "businessman": [
       "finlex_679379"
+    ],
+    "buy": [
+      "finlex_1056980",
+      "finlex_6597175"
     ],
     "buying": [
       "finlex_2920691"
@@ -1314,24 +2383,35 @@
     "cad": [
       "finlex_3230405"
     ],
+    "cadence": [
+      "finlex_11678999"
+    ],
     "calculus": [
       "finlex_250251"
     ],
     "california": [
+      "finlex_932897",
       "finlex_856",
+      "finlex_2093911",
       "finlex_14617",
+      "finlex_3168991",
       "finlex_39120",
       "finlex_256913",
       "finlex_2420207",
+      "finlex_424893",
       "finlex_246920",
       "enwiki_5637"
     ],
     "called": [
       "finlex_188155",
       "finlex_351631",
+      "finlex_5987",
       "finlex_3481010",
       "finlex_588316",
+      "finlex_59399",
+      "finlex_38393",
       "finlex_145440",
+      "finlex_27712",
       "finlex_469008",
       "finlex_33589",
       "enwiki_5663",
@@ -1349,6 +2429,7 @@
     ],
     "canada": [
       "finlex_3230405",
+      "finlex_1196634",
       "enwiki_7147",
       "enwiki_7475",
       "enwiki_5195"
@@ -1367,21 +2448,40 @@
     "cantor": [
       "enwiki_6639"
     ],
+    "caoutchouc": [
+      "finlex_38393"
+    ],
+    "cap": [
+      "finlex_2899731"
+    ],
     "capita": [
       "enwiki_10712"
     ],
     "capital": [
+      "finlex_163062",
+      "finlex_c_2367124506",
+      "finlex_c_3672243128",
       "finlex_148633",
       "finlex_c_620902154",
       "enwiki_11516",
       "enwiki_12316"
     ],
     "capitalization": [
+      "finlex_2899731",
       "finlex_21559"
+    ],
+    "capm": [
+      "finlex_163062"
+    ],
+    "carbohydrates": [
+      "finlex_27712"
     ],
     "card": [
       "finlex_378791",
       "finlex_246920"
+    ],
+    "care": [
+      "finlex_488730"
     ],
     "cargo": [
       "enwiki_1942"
@@ -1398,13 +2498,20 @@
       "finlex_166346"
     ],
     "case": [
-      "finlex_700143"
+      "finlex_700143",
+      "finlex_36806"
     ],
     "cat": [
       "finlex_668125"
     ],
     "caterpillar": [
       "finlex_668125"
+    ],
+    "cattle": [
+      "finlex_63871140"
+    ],
+    "caucho": [
+      "finlex_38393"
     ],
     "caused": [
       "enwiki_9308",
@@ -1413,50 +2520,73 @@
     "cayman": [
       "enwiki_5473"
     ],
+    "cboe": [
+      "finlex_9175348"
+    ],
     "ccj": [
       "finlex_31743"
+    ],
+    "cdns": [
+      "finlex_11678999"
+    ],
+    "cds": [
+      "finlex_316732",
+      "finlex_17686310"
+    ],
+    "center": [
+      "finlex_2420169"
     ],
     "central": [
       "finlex_5101660",
       "finlex_3230405",
       "finlex_4484",
+      "finlex_749262",
       "finlex_188155",
+      "finlex_1138173",
+      "finlex_917127",
+      "finlex_545677",
+      "finlex_9513775",
+      "finlex_1227223",
+      "finlex_3854196",
       "finlex_9474",
       "finlex_10819",
+      "finlex_476255",
       "finlex_35988632",
+      "finlex_1277018",
       "finlex_287797",
+      "finlex_1256958",
       "finlex_48906",
       "finlex_7235622",
       "finlex_492355",
-      "enwiki_3960",
-      "enwiki_5666",
-      "enwiki_5483"
+      "finlex_277069",
+      "finlex_2474012",
+      "finlex_18932345"
     ],
     "centralbanksandmonetarypolicy": [
       "finlex_161947",
       "finlex_1797740",
       "finlex_3230405",
       "finlex_4484",
+      "finlex_749262",
       "finlex_188155",
+      "finlex_1138173",
+      "finlex_749269",
       "finlex_1838387",
       "finlex_395888",
+      "finlex_917127",
+      "finlex_545677",
+      "finlex_9513775",
       "finlex_392350",
       "finlex_c_1731291532",
+      "finlex_274294",
+      "finlex_700316",
       "finlex_47059276",
       "finlex_9474",
       "finlex_768158",
       "finlex_593155",
       "finlex_10819",
       "finlex_679379",
-      "finlex_37412",
-      "finlex_4017931",
-      "finlex_627769",
-      "finlex_35988632",
-      "finlex_774697",
-      "finlex_287797",
-      "finlex_48906",
-      "finlex_7235622",
-      "finlex_492355"
+      "finlex_37412"
     ],
     "century": [
       "enwiki_2634"
@@ -1469,8 +2599,14 @@
       "finlex_36858",
       "enwiki_6700"
     ],
+    "certain": [
+      "finlex_628925"
+    ],
     "cfa": [
       "enwiki_5663"
+    ],
+    "cfpb": [
+      "finlex_30814208"
     ],
     "cftc": [
       "finlex_c_1966872250"
@@ -1480,6 +2616,9 @@
     ],
     "chain": [
       "finlex_446056",
+      "finlex_2480627",
+      "finlex_178771",
+      "finlex_18581242",
       "finlex_33589"
     ],
     "chair": [
@@ -1488,7 +2627,14 @@
     "chalcolithic": [
       "enwiki_7446"
     ],
+    "change": [
+      "finlex_193717"
+    ],
+    "changes": [
+      "finlex_603304"
+    ],
     "characteristics": [
+      "finlex_56143259",
       "enwiki_14647",
       "enwiki_15578"
     ],
@@ -1497,20 +2643,31 @@
     ],
     "charles": [
       "finlex_c_1731291532",
+      "finlex_1168160",
       "enwiki_2070"
+    ],
+    "charlotte": [
+      "finlex_225721"
     ],
     "chartered": [
       "finlex_3230405"
     ],
     "chemical": [
+      "finlex_904",
+      "finlex_24580536",
       "finlex_125293",
+      "finlex_1922948",
       "finlex_17561",
       "finlex_21274",
       "finlex_23319",
       "finlex_23324",
+      "finlex_30042",
       "finlex_31743",
-      "enwiki_904",
+      "finlex_34420",
       "enwiki_8102"
+    ],
+    "chemicals": [
+      "finlex_1945604"
     ],
     "chevron": [
       "finlex_284749"
@@ -1519,6 +2676,7 @@
       "finlex_2332769"
     ],
     "chicago": [
+      "finlex_37665564",
       "finlex_351631",
       "finlex_7492859"
     ],
@@ -1527,10 +2685,18 @@
       "enwiki_12137"
     ],
     "chinese": [
+      "finlex_378691",
+      "finlex_322572",
       "finlex_463574"
     ],
     "chocolate": [
       "enwiki_7089"
+    ],
+    "chubb": [
+      "finlex_1171728"
+    ],
+    "cincinnati": [
+      "finlex_19629560"
     ],
     "cisco": [
       "finlex_51746"
@@ -1542,7 +2708,12 @@
       "finlex_207299"
     ],
     "city": [
+      "finlex_885066",
+      "finlex_2420169",
+      "finlex_197867",
       "finlex_74384",
+      "finlex_62304",
+      "finlex_26989",
       "enwiki_5391"
     ],
     "civilian": [
@@ -1556,7 +2727,8 @@
       "finlex_39120"
     ],
     "class": [
-      "finlex_1137949"
+      "finlex_1137949",
+      "finlex_27712"
     ],
     "classified": [
       "enwiki_5598"
@@ -1564,21 +2736,56 @@
     "clean": [
       "finlex_5533631"
     ],
+    "clearing": [
+      "finlex_928121"
+    ],
+    "clearstream": [
+      "finlex_1227223"
+    ],
+    "cleveland": [
+      "finlex_2324724"
+    ],
+    "clinical": [
+      "finlex_9814285"
+    ],
+    "clos": [
+      "finlex_18168380"
+    ],
     "cloud": [
-      "finlex_90451"
+      "finlex_90451",
+      "finlex_40075229",
+      "finlex_31830044",
+      "finlex_47443042"
+    ],
+    "cmbs": [
+      "finlex_2099456"
+    ],
+    "cmcsa": [
+      "finlex_303749"
     ],
     "cme": [
       "finlex_351631",
       "finlex_7492859",
+      "finlex_c_1850965614",
       "finlex_447844",
       "finlex_39148522"
     ],
     "cnh": [
+      "finlex_1307966",
       "finlex_48906"
+    ],
+    "coal": [
+      "finlex_5987"
     ],
     "coast": [
       "finlex_29005",
       "enwiki_13299"
+    ],
+    "coatings": [
+      "finlex_2324724"
+    ],
+    "cobalt": [
+      "finlex_24580536"
     ],
     "coca": [
       "finlex_914869"
@@ -1591,9 +2798,15 @@
       "enwiki_7089",
       "enwiki_9371"
     ],
+    "code": [
+      "finlex_28897"
+    ],
     "coffee": [
       "finlex_604727",
       "enwiki_4913"
+    ],
+    "coffeehouses": [
+      "finlex_178771"
     ],
     "coil": [
       "enwiki_15378"
@@ -1601,8 +2814,20 @@
     "coins": [
       "finlex_3992138"
     ],
+    "cointegration": [
+      "finlex_1822603"
+    ],
     "cola": [
       "finlex_914869"
+    ],
+    "colgate": [
+      "finlex_235526"
+    ],
+    "collateralized": [
+      "finlex_18168380"
+    ],
+    "colloquially": [
+      "finlex_274294"
     ],
     "colombia": [
       "enwiki_5839"
@@ -1622,17 +2847,28 @@
     "com": [
       "enwiki_9021"
     ],
+    "combination": [
+      "finlex_26818"
+    ],
     "combining": [
       "enwiki_9351"
+    ],
+    "combustible": [
+      "finlex_5987"
     ],
     "combustion": [
       "enwiki_8540"
     ],
+    "comcast": [
+      "finlex_303749"
+    ],
     "commerce": [
-      "finlex_90451"
+      "finlex_90451",
+      "finlex_77543"
     ],
     "commercial": [
       "finlex_395888",
+      "finlex_2099456",
       "finlex_3481010",
       "finlex_411315"
     ],
@@ -1641,6 +2877,7 @@
       "finlex_c_3450798330"
     ],
     "committee": [
+      "finlex_1291335",
       "finlex_27403620",
       "finlex_593155"
     ],
@@ -1649,30 +2886,30 @@
       "enwiki_10166"
     ],
     "commoditiesandphysicalmaterials": [
+      "finlex_904",
+      "finlex_3784265",
       "finlex_1150532",
+      "finlex_2899731",
+      "finlex_5987",
+      "finlex_24580536",
       "finlex_54229",
       "finlex_604727",
+      "finlex_2099456",
       "finlex_3481010",
       "finlex_125293",
+      "finlex_36806",
+      "finlex_608623",
+      "finlex_23639",
       "finlex_2697304",
+      "finlex_1242478",
       "finlex_145352",
+      "finlex_c_3672243128",
       "finlex_832128",
       "finlex_17561",
+      "finlex_63871140",
+      "finlex_59399",
       "finlex_20656228",
-      "finlex_22131",
-      "finlex_21274",
-      "finlex_23319",
-      "finlex_23324",
-      "finlex_145440",
-      "finlex_417044",
-      "finlex_3992138",
-      "finlex_62784",
-      "finlex_31743",
-      "finlex_797304",
-      "finlex_36858",
-      "enwiki_1942",
-      "enwiki_904",
-      "enwiki_3251"
+      "finlex_22131"
     ],
     "commodity": [
       "finlex_c_1966872250"
@@ -1681,14 +2918,19 @@
       "enwiki_12316"
     ],
     "commonly": [
+      "finlex_488730",
+      "finlex_1929321",
       "finlex_347756",
       "finlex_4474850",
+      "finlex_608623",
+      "finlex_1242478",
       "finlex_44614066",
+      "finlex_37398",
       "enwiki_4169",
       "enwiki_5663"
     ],
     "commonwealth": [
-      "enwiki_904",
+      "finlex_904",
       "enwiki_5602"
     ],
     "communities": [
@@ -1697,34 +2939,50 @@
     "comoros": [
       "enwiki_6007"
     ],
+    "companies": [
+      "finlex_8609564",
+      "finlex_651269"
+    ],
     "company": [
+      "finlex_7664801",
+      "finlex_37665564",
+      "finlex_32058290",
       "finlex_47489893",
       "finlex_90451",
+      "finlex_326512",
+      "finlex_932897",
       "finlex_856",
+      "finlex_17555269",
+      "finlex_200825",
       "finlex_2152506",
+      "finlex_885066",
       "finlex_18933266",
       "finlex_668125",
+      "finlex_1168160",
+      "finlex_1171728",
       "finlex_207299",
+      "finlex_235526",
       "finlex_319730",
-      "finlex_758905",
-      "finlex_588316",
-      "finlex_14617",
-      "finlex_7429730",
-      "finlex_19001",
-      "finlex_1100754",
-      "finlex_39120",
-      "finlex_22591",
-      "finlex_256913",
-      "finlex_2420207",
-      "finlex_5533631",
-      "finlex_914869",
-      "finlex_463574",
-      "finlex_1845551",
-      "enwiki_1942",
-      "enwiki_10166"
+      "finlex_1199246",
+      "finlex_10377597",
+      "finlex_2339177",
+      "finlex_40075229",
+      "finlex_c_2367124506"
     ],
     "comparable": [
       "finlex_547742"
+    ],
+    "compare": [
+      "finlex_2899731"
+    ],
+    "compared": [
+      "finlex_3459630"
+    ],
+    "compares": [
+      "finlex_3459630"
+    ],
+    "compiled": [
+      "finlex_2299695"
     ],
     "complex": [
       "enwiki_14412"
@@ -1741,23 +2999,50 @@
     "comprises": [
       "enwiki_14552"
     ],
+    "comprising": [
+      "finlex_32079419",
+      "finlex_2206608"
+    ],
+    "comptroller": [
+      "finlex_1184385"
+    ],
     "computer": [
       "finlex_1955"
+    ],
+    "computing": [
+      "finlex_31830044"
     ],
     "concept": [
       "finlex_8307819"
     ],
+    "conduct": [
+      "finlex_27734710"
+    ],
     "conducting": [
       "finlex_3481010"
     ],
+    "confectionery": [
+      "finlex_37231747"
+    ],
     "conflict": [
+      "finlex_2911169",
       "enwiki_9082"
     ],
+    "confused": [
+      "finlex_193717"
+    ],
     "conglomerate": [
+      "finlex_7664801",
       "finlex_47489893",
       "finlex_90451",
+      "finlex_1929321",
       "finlex_51746",
-      "finlex_19001"
+      "finlex_303749",
+      "finlex_858708",
+      "finlex_19001",
+      "finlex_63554945",
+      "finlex_840432",
+      "finlex_26989"
     ],
     "connects": [
       "finlex_24849"
@@ -1765,11 +3050,18 @@
     "conocophillips": [
       "finlex_319730"
     ],
+    "conomiques": [
+      "finlex_33853117"
+    ],
+    "consensus": [
+      "finlex_68695418"
+    ],
     "considered": [
       "enwiki_9895",
       "enwiki_5452"
     ],
     "consisting": [
+      "finlex_1196634",
       "enwiki_4169",
       "enwiki_7147"
     ],
@@ -1777,15 +3069,26 @@
       "enwiki_657"
     ],
     "construction": [
-      "finlex_668125"
+      "finlex_668125",
+      "finlex_2299695"
     ],
     "consumer": [
       "finlex_856",
+      "finlex_235526",
+      "finlex_30814208",
       "finlex_217152",
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_19629560",
+      "finlex_46445426"
+    ],
+    "consumption": [
+      "finlex_1168198"
     ],
     "contact": [
       "enwiki_13299"
+    ],
+    "contain": [
+      "finlex_56509"
     ],
     "contains": [
       "enwiki_4913"
@@ -1796,15 +3099,29 @@
     "continuing": [
       "enwiki_5556"
     ],
+    "continuous": [
+      "finlex_203523"
+    ],
     "contract": [
+      "finlex_316732",
       "finlex_41754003",
-      "finlex_253568"
+      "finlex_253568",
+      "finlex_63871140"
+    ],
+    "control": [
+      "finlex_180855"
     ],
     "controls": [
       "enwiki_11516"
     ],
     "converge": [
       "finlex_14013014"
+    ],
+    "convertible": [
+      "finlex_1491847"
+    ],
+    "coop": [
+      "finlex_33853117"
     ],
     "coordination": [
       "enwiki_15578"
@@ -1820,44 +3137,63 @@
       "enwiki_15378"
     ],
     "core": [
+      "finlex_c_881058735",
       "finlex_c_505389850",
       "finlex_c_2243306594",
+      "finlex_c_2411804460",
       "finlex_c_1731291532",
       "finlex_c_1966872250",
+      "finlex_c_2367124506",
+      "finlex_c_3550963250",
+      "finlex_c_3355096709",
+      "finlex_c_1850965614",
       "finlex_c_2501117671",
+      "finlex_c_3672243128",
       "finlex_c_916771474",
+      "finlex_c_1665620415",
+      "finlex_c_2619354690",
+      "finlex_c_4030546902",
       "finlex_c_3837004934",
+      "finlex_c_535820986",
+      "finlex_c_3003784773",
       "finlex_c_2845591296",
+      "finlex_c_3098898677",
+      "finlex_c_1004982614",
       "finlex_c_3450798330",
       "finlex_c_620902154"
     ],
     "corn": [
+      "finlex_608623",
       "finlex_20656228"
     ],
+    "corporate": [
+      "finlex_303749"
+    ],
     "corporation": [
+      "finlex_1945604",
+      "finlex_326512",
+      "finlex_12207828",
       "finlex_347756",
       "finlex_3230405",
       "finlex_18933266",
+      "finlex_1313984",
+      "finlex_1168160",
       "finlex_284749",
       "finlex_51746",
+      "finlex_303749",
       "finlex_319730",
       "finlex_446056",
+      "finlex_1199246",
+      "finlex_10377597",
+      "finlex_2339177",
+      "finlex_287792",
+      "finlex_928121",
+      "finlex_1711438",
       "finlex_18848197",
       "finlex_164394",
-      "finlex_14617",
-      "finlex_166826",
-      "finlex_66527",
-      "finlex_378791",
-      "finlex_19001",
-      "finlex_1100754",
-      "finlex_39120",
-      "finlex_22591",
-      "finlex_1213210",
-      "finlex_256913",
-      "finlex_914869",
-      "finlex_246920",
-      "finlex_33589",
-      "enwiki_10166"
+      "finlex_77543",
+      "finlex_52108",
+      "finlex_225721"
     ],
     "cosmic": [
       "enwiki_5382"
@@ -1869,6 +3205,7 @@
       "enwiki_5382"
     ],
     "cost": [
+      "finlex_3784265",
       "finlex_7601602",
       "finlex_446056",
       "enwiki_9308"
@@ -1880,10 +3217,18 @@
       "finlex_446056"
     ],
     "cotton": [
+      "finlex_36806",
       "enwiki_3565"
     ],
+    "counter": [
+      "finlex_1561053"
+    ],
     "countries": [
+      "finlex_32079419",
+      "finlex_2206608",
+      "finlex_23639",
       "finlex_166346",
+      "finlex_16597487",
       "enwiki_5436",
       "enwiki_10883"
     ],
@@ -1893,17 +3238,33 @@
       "enwiki_12113",
       "enwiki_15665"
     ],
+    "county": [
+      "finlex_5617513"
+    ],
     "covers": [
       "enwiki_14971"
     ],
     "cpi": [
-      "finlex_217152"
+      "finlex_217152",
+      "finlex_700316",
+      "finlex_153390",
+      "finlex_603304",
+      "finlex_26818"
     ],
     "cre": [
       "finlex_3481010"
     ],
+    "creation": [
+      "finlex_31830044"
+    ],
     "credit": [
+      "finlex_316732",
       "finlex_768158"
+    ],
+    "crisis": [
+      "finlex_262233",
+      "finlex_c_881058735",
+      "finlex_c_3550963250"
     ],
     "criterion": [
       "finlex_3047554"
@@ -1915,6 +3276,7 @@
       "enwiki_5578"
     ],
     "crops": [
+      "finlex_608623",
       "enwiki_6700"
     ],
     "crown": [
@@ -1924,11 +3286,20 @@
       "finlex_1150532",
       "finlex_797304"
     ],
+    "crust": [
+      "finlex_24580536"
+    ],
     "cryptocurrency": [
       "finlex_28249265"
     ],
     "csco": [
       "finlex_51746"
+    ],
+    "csx": [
+      "finlex_1199246"
+    ],
+    "cta": [
+      "finlex_6597175"
     ],
     "cuba": [
       "enwiki_12137"
@@ -1949,11 +3320,16 @@
     "currencies": [
       "enwiki_5663"
     ],
+    "currency": [
+      "finlex_1184385"
+    ],
     "currently": [
+      "finlex_32079419",
       "enwiki_5663"
     ],
     "curve": [
       "finlex_4017931",
+      "finlex_153390",
       "finlex_547742"
     ],
     "customer": [
@@ -1962,8 +3338,17 @@
     "customs": [
       "finlex_55551"
     ],
+    "cvs": [
+      "finlex_10377597"
+    ],
     "cvx": [
       "finlex_284749"
+    ],
+    "cwb": [
+      "finlex_1491847"
+    ],
+    "cybersecurity": [
+      "finlex_2093911"
     ],
     "cypress": [
       "enwiki_5637"
@@ -1971,6 +3356,15 @@
     "cyprus": [
       "enwiki_5598",
       "enwiki_5602"
+    ],
+    "d05": [
+      "finlex_287792"
+    ],
+    "dallas": [
+      "finlex_47768"
+    ],
+    "danaher": [
+      "finlex_2339177"
     ],
     "danish": [
       "enwiki_14130"
@@ -1982,11 +3376,30 @@
     "dartmoor": [
       "enwiki_14971"
     ],
+    "data": [
+      "finlex_c_2411804460",
+      "finlex_2420169",
+      "finlex_47443042"
+    ],
+    "datadog": [
+      "finlex_40075229"
+    ],
     "dates": [
       "enwiki_13299"
     ],
+    "dbmf": [
+      "finlex_6597175"
+    ],
+    "dbs": [
+      "finlex_287792"
+    ],
+    "ddog": [
+      "finlex_40075229"
+    ],
     "debt": [
-      "finlex_4017931"
+      "finlex_c_3550963250",
+      "finlex_4017931",
+      "finlex_17686310"
     ],
     "december": [
       "finlex_1838387",
@@ -1997,8 +3410,24 @@
       "finlex_28249265",
       "finlex_41754003"
     ],
+    "decision": [
+      "finlex_4438311"
+    ],
+    "decrease": [
+      "finlex_48847",
+      "finlex_700316"
+    ],
+    "deere": [
+      "finlex_c_2367124506"
+    ],
+    "default": [
+      "finlex_316732",
+      "finlex_17686310"
+    ],
     "defense": [
-      "finlex_66527"
+      "finlex_66527",
+      "finlex_216886",
+      "finlex_63554945"
     ],
     "defined": [
       "finlex_37412"
@@ -2006,9 +3435,24 @@
     "defining": [
       "enwiki_4620"
     ],
+    "deflation": [
+      "finlex_48847"
+    ],
+    "deflator": [
+      "finlex_1168198"
+    ],
+    "delaware": [
+      "finlex_4846353"
+    ],
     "demand": [
       "finlex_175537",
       "enwiki_9307"
+    ],
+    "dence": [
+      "finlex_11678999"
+    ],
+    "denominated": [
+      "finlex_628925"
     ],
     "denoted": [
       "enwiki_12316"
@@ -2018,6 +3462,9 @@
     ],
     "denver": [
       "finlex_1100754"
+    ],
+    "department": [
+      "finlex_18581242"
     ],
     "dependent": [
       "enwiki_3565",
@@ -2032,23 +3479,46 @@
       "enwiki_2070"
     ],
     "deposit": [
+      "finlex_628925",
       "finlex_164394"
     ],
     "depository": [
+      "finlex_1227223",
+      "finlex_928121",
       "finlex_768158"
+    ],
+    "depot": [
+      "finlex_c_1004982614"
+    ],
+    "depression": [
+      "finlex_19283335"
+    ],
+    "derivative": [
+      "finlex_1561053"
     ],
     "derivatives": [
       "finlex_351631",
       "finlex_250251"
     ],
+    "derived": [
+      "finlex_57561",
+      "finlex_5461800"
+    ],
     "descendants": [
       "enwiki_2070"
     ],
+    "describe": [
+      "finlex_628925"
+    ],
     "describes": [
+      "finlex_1822603",
       "finlex_164397",
+      "finlex_10163132",
       "enwiki_4116"
     ],
     "design": [
+      "finlex_11678999",
+      "finlex_424893",
       "enwiki_7475"
     ],
     "designer": [
@@ -2056,12 +3526,22 @@
     ],
     "designs": [
       "finlex_18933266",
-      "finlex_14617"
+      "finlex_14617",
+      "finlex_216886"
+    ],
+    "determine": [
+      "finlex_1291335",
+      "finlex_163062"
     ],
     "deuterium": [
       "enwiki_7475"
     ],
+    "deutsche": [
+      "finlex_1227223",
+      "finlex_274294"
+    ],
     "developed": [
+      "finlex_22833742",
       "enwiki_9021",
       "enwiki_9895",
       "enwiki_5578",
@@ -2084,17 +3564,26 @@
       "enwiki_5483"
     ],
     "development": [
+      "finlex_33853117",
       "enwiki_4620"
     ],
     "develops": [
       "finlex_51746",
+      "finlex_2339177",
+      "finlex_2093911",
+      "finlex_1184796",
       "finlex_2420207"
     ],
     "device": [
+      "finlex_1012668",
       "enwiki_15378"
     ],
     "devices": [
+      "finlex_488730",
       "finlex_c_505389850"
+    ],
+    "dhr": [
+      "finlex_2339177"
     ],
     "diego": [
       "finlex_256913"
@@ -2104,13 +3593,19 @@
     ],
     "difference": [
       "finlex_317064",
+      "finlex_4438311",
+      "finlex_1421793",
       "enwiki_4810"
     ],
     "different": [
+      "finlex_2899731",
       "finlex_64489",
       "enwiki_3292",
       "enwiki_7147",
       "enwiki_5391"
+    ],
+    "dilemma": [
+      "finlex_2911169"
     ],
     "diplomat": [
       "finlex_1797740"
@@ -2125,11 +3620,21 @@
       "enwiki_14647",
       "enwiki_15578"
     ],
+    "dis": [
+      "finlex_37398"
+    ],
     "discount": [
+      "finlex_18581242",
       "finlex_33589"
     ],
     "discovered": [
       "finlex_23319"
+    ],
+    "disinflation": [
+      "finlex_700316"
+    ],
+    "disney": [
+      "finlex_37398"
     ],
     "dispute": [
       "enwiki_9082"
@@ -2137,11 +3642,24 @@
     "disputes": [
       "enwiki_9082"
     ],
+    "distributed": [
+      "finlex_5740025"
+    ],
     "diversified": [
       "enwiki_5195"
     ],
+    "divisions": [
+      "finlex_2405"
+    ],
+    "diyyah": [
+      "finlex_290527"
+    ],
     "dodd": [
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_26200645"
+    ],
+    "does": [
+      "finlex_30874304"
     ],
     "doh": [
       "finlex_1955"
@@ -2150,6 +3668,9 @@
       "finlex_90451",
       "finlex_51746",
       "finlex_758905"
+    ],
+    "dollar": [
+      "finlex_628925"
     ],
     "dollars": [
       "finlex_1817091"
@@ -2173,8 +3694,23 @@
     "dotless": [
       "finlex_700143"
     ],
+    "downturn": [
+      "finlex_19283335"
+    ],
+    "drawdown": [
+      "finlex_c_1665620415"
+    ],
+    "drawing": [
+      "finlex_28897"
+    ],
     "dried": [
       "finlex_54229"
+    ],
+    "dry": [
+      "finlex_3784265"
+    ],
+    "dtcc": [
+      "finlex_928121"
     ],
     "ductile": [
       "finlex_125293",
@@ -2182,6 +3718,12 @@
     ],
     "due": [
       "finlex_54229"
+    ],
+    "duk": [
+      "finlex_1711438"
+    ],
+    "duke": [
+      "finlex_1711438"
     ],
     "during": [
       "enwiki_9021"
@@ -2192,15 +3734,27 @@
     "dxy": [
       "finlex_317064",
       "finlex_395888",
+      "finlex_628925",
       "finlex_10819",
+      "finlex_2206608",
+      "finlex_1196634",
+      "finlex_1307966",
       "finlex_35988632",
+      "finlex_1277018",
+      "finlex_3606600",
+      "finlex_2299695",
       "finlex_1817091",
+      "finlex_341993",
       "finlex_64489",
+      "finlex_28897",
       "finlex_48113",
-      "finlex_55551"
+      "finlex_55551",
+      "finlex_2911169",
+      "finlex_33873"
     ],
     "dynamics": [
-      "finlex_113515"
+      "finlex_113515",
+      "finlex_52108"
     ],
     "dysprosium": [
       "enwiki_8102"
@@ -2209,6 +3763,7 @@
       "enwiki_4116"
     ],
     "earth": [
+      "finlex_24580536",
       "finlex_145440",
       "enwiki_8102"
     ],
@@ -2233,9 +3788,19 @@
     "eccles": [
       "finlex_774697"
     ],
+    "econometrics": [
+      "finlex_1822603"
+    ],
     "economic": [
       "finlex_411315",
+      "finlex_1196634",
       "finlex_37412",
+      "finlex_19283335",
+      "finlex_3606600",
+      "finlex_33853117",
+      "finlex_5461800",
+      "finlex_26818",
+      "finlex_2911169",
       "enwiki_9317",
       "enwiki_14552"
     ],
@@ -2244,8 +3809,11 @@
     ],
     "economics": [
       "finlex_317064",
+      "finlex_48847",
+      "finlex_193717",
+      "finlex_13681",
+      "finlex_1307966",
       "enwiki_3205",
-      "enwiki_13681",
       "enwiki_14552"
     ],
     "economies": [
@@ -2257,9 +3825,11 @@
       "finlex_1797740",
       "finlex_1838387",
       "finlex_627769",
-      "finlex_774697"
+      "finlex_774697",
+      "finlex_607593"
     ],
     "economy": [
+      "finlex_1307966",
       "enwiki_9307",
       "enwiki_9895",
       "enwiki_1841",
@@ -2282,26 +3852,33 @@
       "enwiki_12113",
       "enwiki_12181",
       "enwiki_13399",
-      "enwiki_14647",
-      "enwiki_14702"
+      "enwiki_14647"
     ],
     "ecuador": [
       "enwiki_9339"
+    ],
+    "eda": [
+      "finlex_424893"
     ],
     "eden": [
       "finlex_1845551"
     ],
     "edible": [
+      "finlex_57561",
       "enwiki_6700"
     ],
     "education": [
       "enwiki_1841"
+    ],
+    "eem": [
+      "finlex_32079419"
     ],
     "efek": [
       "finlex_3879756"
     ],
     "effect": [
       "finlex_604727",
+      "finlex_3606600",
       "enwiki_2070"
     ],
     "eft": [
@@ -2320,35 +3897,49 @@
     "eighth": [
       "enwiki_9339"
     ],
+    "electric": [
+      "finlex_1711438",
+      "finlex_633389",
+      "finlex_198072"
+    ],
     "electrical": [
       "enwiki_3292"
     ],
     "electronic": [
       "finlex_12057894",
+      "finlex_424893",
       "enwiki_10333"
     ],
     "electronics": [
-      "finlex_856"
+      "finlex_856",
+      "finlex_46445426"
     ],
     "element": [
+      "finlex_904",
+      "finlex_24580536",
       "finlex_125293",
       "finlex_17561",
       "finlex_21274",
       "finlex_23319",
       "finlex_23324",
       "finlex_145440",
+      "finlex_30042",
       "finlex_31743",
-      "enwiki_904",
+      "finlex_34420",
       "enwiki_8102"
     ],
     "elements": [
       "finlex_145440"
     ],
     "elevated": [
+      "finlex_26818",
       "enwiki_8540"
     ],
     "eli": [
       "finlex_758905"
+    ],
+    "emb": [
+      "finlex_17686310"
     ],
     "embargoes": [
       "finlex_411315"
@@ -2360,8 +3951,17 @@
       "enwiki_1094",
       "enwiki_14647"
     ],
+    "emirates": [
+      "finlex_9513775"
+    ],
+    "employed": [
+      "finlex_1491847"
+    ],
     "employees": [
       "enwiki_6639"
+    ],
+    "employment": [
+      "finlex_2299695"
     ],
     "enabling": [
       "finlex_166346",
@@ -2379,17 +3979,23 @@
     "energy": [
       "finlex_284749",
       "finlex_319730",
+      "finlex_1711438",
+      "finlex_4846353",
       "finlex_5533631",
+      "finlex_306926",
       "enwiki_10166"
     ],
     "engaged": [
       "finlex_90451",
-      "finlex_319730"
+      "finlex_319730",
+      "finlex_4846353"
     ],
     "engine": [
+      "finlex_633389",
       "enwiki_8540"
     ],
     "engineering": [
+      "finlex_1313984",
       "finlex_668125"
     ],
     "england": [
@@ -2397,7 +4003,11 @@
       "enwiki_13945"
     ],
     "english": [
-      "enwiki_904"
+      "finlex_904",
+      "finlex_2405",
+      "finlex_23639",
+      "finlex_59399",
+      "finlex_30984"
     ],
     "enron": [
       "enwiki_10166"
@@ -2405,27 +4015,52 @@
     "enterprise": [
       "finlex_2152506"
     ],
+    "entertainment": [
+      "finlex_303749"
+    ],
+    "eog": [
+      "finlex_4846353"
+    ],
+    "eqix": [
+      "finlex_2420169"
+    ],
     "equatorial": [
       "enwiki_9371"
     ],
+    "equilibrium": [
+      "finlex_1822603"
+    ],
+    "equinix": [
+      "finlex_2420169"
+    ],
     "equipment": [
-      "finlex_668125"
+      "finlex_668125",
+      "finlex_3168991",
+      "finlex_4841974"
     ],
     "eritrea": [
       "enwiki_9381"
     ],
-    "erodes": [
-      "enwiki_13681"
+    "esma": [
+      "finlex_30554781"
     ],
     "essayist": [
       "enwiki_15614"
     ],
     "established": [
+      "finlex_1138173",
       "finlex_395888",
+      "finlex_277069",
+      "finlex_2474012",
+      "finlex_18932345",
       "finlex_48113"
     ],
     "estate": [
+      "finlex_12207828",
+      "finlex_2899731",
       "finlex_3481010",
+      "finlex_1199246",
+      "finlex_39111480",
       "finlex_417044"
     ],
     "estimate": [
@@ -2434,8 +4069,14 @@
     "estimates": [
       "finlex_148633"
     ],
+    "estimation": [
+      "finlex_180855"
+    ],
     "eth": [
       "finlex_41754003"
+    ],
+    "ethanol": [
+      "finlex_608623"
     ],
     "ether": [
       "finlex_41754003"
@@ -2447,8 +4088,24 @@
       "finlex_47059276"
     ],
     "eur": [
+      "finlex_749262",
+      "finlex_1227223",
+      "finlex_274294",
+      "finlex_3854196",
       "finlex_9474",
+      "finlex_c_3550963250",
+      "finlex_1196634",
+      "finlex_1277018",
       "finlex_48113"
+    ],
+    "euroclear": [
+      "finlex_3854196"
+    ],
+    "eurodollar": [
+      "finlex_628925"
+    ],
+    "eurodollars": [
+      "finlex_628925"
     ],
     "europe": [
       "enwiki_5578",
@@ -2457,14 +4114,33 @@
     ],
     "european": [
       "finlex_9474",
+      "finlex_c_3550963250",
+      "finlex_30554781",
+      "finlex_2206608",
       "enwiki_14702",
       "enwiki_9317"
     ],
     "eurosystem": [
+      "finlex_749262",
       "finlex_9474"
     ],
     "evaluate": [
       "finlex_8307819"
+    ],
+    "evendale": [
+      "finlex_633389"
+    ],
+    "evolution": [
+      "finlex_10163132"
+    ],
+    "ewh": [
+      "finlex_378691"
+    ],
+    "ewj": [
+      "finlex_191354"
+    ],
+    "ews": [
+      "finlex_840432"
     ],
     "exact": [
       "enwiki_657"
@@ -2472,12 +4148,17 @@
     "exchange": [
       "finlex_351631",
       "finlex_7492859",
+      "finlex_378691",
       "finlex_3879756",
       "finlex_7429730",
       "finlex_223968",
+      "finlex_197867",
       "finlex_21559",
       "finlex_21560",
+      "finlex_439958",
       "finlex_3992138",
+      "finlex_840432",
+      "finlex_191354",
       "finlex_c_3450798330",
       "enwiki_1488"
     ],
@@ -2486,6 +4167,13 @@
     ],
     "executing": [
       "finlex_2484768"
+    ],
+    "execution": [
+      "finlex_4438311",
+      "finlex_1421793"
+    ],
+    "executive": [
+      "finlex_1012668"
     ],
     "expanded": [
       "enwiki_4116"
@@ -2497,12 +4185,18 @@
       "enwiki_3205"
     ],
     "expected": [
-      "finlex_8307819"
+      "finlex_8307819",
+      "finlex_1421793"
+    ],
+    "expenditures": [
+      "finlex_1168198"
     ],
     "exploration": [
-      "finlex_319730"
+      "finlex_319730",
+      "finlex_4846353"
     ],
     "exponential": [
+      "finlex_203523",
       "enwiki_5382"
     ],
     "exporting": [
@@ -2511,6 +4205,9 @@
     "exports": [
       "finlex_1817091",
       "enwiki_4810"
+    ],
+    "express": [
+      "finlex_326512"
     ],
     "extension": [
       "enwiki_12316"
@@ -2524,8 +4221,30 @@
     "exxonmobil": [
       "finlex_18848197"
     ],
+    "fab": [
+      "finlex_3168991"
+    ],
+    "fabrication": [
+      "finlex_4841974"
+    ],
+    "facilitates": [
+      "finlex_33873"
+    ],
+    "facilities": [
+      "finlex_39111480"
+    ],
+    "factor": [
+      "finlex_56143259",
+      "finlex_18499106"
+    ],
     "factorial": [
       "enwiki_12316"
+    ],
+    "failure": [
+      "finlex_17686310"
+    ],
+    "fama": [
+      "finlex_18499106"
     ],
     "family": [
       "enwiki_6700"
@@ -2533,11 +4252,20 @@
     "fantasy": [
       "enwiki_12283"
     ],
+    "fargo": [
+      "finlex_16597487"
+    ],
     "farming": [
       "enwiki_9381"
     ],
     "faroe": [
       "enwiki_10702"
+    ],
+    "fast": [
+      "finlex_2480627"
+    ],
+    "fca": [
+      "finlex_27734710"
     ],
     "fcx": [
       "finlex_125293",
@@ -2545,6 +4273,9 @@
     ],
     "fdic": [
       "finlex_164394"
+    ],
+    "fdx": [
+      "finlex_77543"
     ],
     "february": [
       "finlex_35988632"
@@ -2554,62 +4285,115 @@
       "finlex_c_1731291532",
       "finlex_47059276",
       "finlex_10819",
+      "finlex_63871140",
       "finlex_774697"
     ],
     "federal": [
       "finlex_392350",
+      "finlex_274294",
       "finlex_164394",
+      "finlex_10034181",
       "finlex_768158",
       "finlex_593155",
       "finlex_10819",
       "finlex_67031",
       "enwiki_11934"
     ],
+    "fedex": [
+      "finlex_77543"
+    ],
     "fedfunds": [
       "finlex_768158",
-      "finlex_593155"
+      "finlex_593155",
+      "finlex_1168198",
+      "finlex_153390",
+      "finlex_607593"
+    ],
+    "feedlot": [
+      "finlex_63871140"
     ],
     "fermented": [
       "finlex_54229"
     ],
+    "fermenting": [
+      "finlex_608623"
+    ],
+    "fiber": [
+      "finlex_36806"
+    ],
     "field": [
       "finlex_8307819"
     ],
+    "fields": [
+      "finlex_7664801"
+    ],
+    "filter": [
+      "finlex_180855"
+    ],
+    "filtering": [
+      "finlex_180855"
+    ],
+    "final": [
+      "finlex_4438311"
+    ],
     "finance": [
+      "finlex_22833742",
+      "finlex_163062",
       "finlex_12825230",
       "finlex_250251",
+      "finlex_10163132",
       "finlex_4017931",
       "finlex_3047554",
+      "finlex_1277018",
       "finlex_14013014",
       "finlex_934837",
+      "finlex_1421793",
       "finlex_1137949",
+      "finlex_5693885",
+      "finlex_2911169",
+      "finlex_1869136",
       "enwiki_1841"
     ],
     "financial": [
+      "finlex_262233",
+      "finlex_c_881058735",
+      "finlex_326512",
       "finlex_38055",
       "finlex_113515",
+      "finlex_1168160",
       "finlex_207299",
+      "finlex_30814208",
+      "finlex_316732",
+      "finlex_287792",
+      "finlex_928121",
       "finlex_411315",
+      "finlex_3854196",
+      "finlex_628925",
       "finlex_8307819",
+      "finlex_10034181",
+      "finlex_27734710",
       "finlex_12481308",
+      "finlex_22263201",
       "finlex_335244",
+      "finlex_322572",
+      "finlex_4438311",
       "finlex_253568",
-      "finlex_c_2501117671",
-      "finlex_7429730",
-      "finlex_15251",
-      "finlex_c_916771474",
-      "finlex_14013014",
-      "finlex_287797",
-      "finlex_48113",
-      "enwiki_6639",
-      "enwiki_5666",
-      "enwiki_11516"
+      "finlex_c_2501117671"
     ],
     "financier": [
       "finlex_47059276"
     ],
     "financing": [
       "finlex_c_2845591296"
+    ],
+    "finanzdienstleistungsaufsicht": [
+      "finlex_10034181"
+    ],
+    "findlay": [
+      "finlex_1209923"
+    ],
+    "fine": [
+      "finlex_59399"
     ],
     "finland": [
       "enwiki_10712"
@@ -2618,13 +4402,25 @@
       "finlex_12481308"
     ],
     "firm": [
+      "finlex_2405",
+      "finlex_13724354",
+      "finlex_1313984",
+      "finlex_435598",
       "finlex_447844",
+      "finlex_8609564",
+      "finlex_25866628",
       "enwiki_6639"
     ],
     "first": [
       "finlex_28249265",
       "finlex_1150532",
       "finlex_250251"
+    ],
+    "fiscal": [
+      "finlex_193717"
+    ],
+    "fisher": [
+      "finlex_9814285"
     ],
     "fisheries": [
       "enwiki_9381"
@@ -2634,13 +4430,30 @@
     ],
     "fixed": [
       "finlex_2152506",
+      "finlex_c_3355096709",
       "finlex_37412"
+    ],
+    "fluffy": [
+      "finlex_36806"
     ],
     "fluoride": [
       "enwiki_3251"
     ],
     "fluorophosphate": [
       "enwiki_3251"
+    ],
+    "focus": [
+      "finlex_322572"
+    ],
+    "focused": [
+      "finlex_1199246",
+      "finlex_168632"
+    ],
+    "focuses": [
+      "finlex_424893"
+    ],
+    "following": [
+      "finlex_6597175"
     ],
     "fomc": [
       "finlex_161947",
@@ -2654,13 +4467,19 @@
       "finlex_679421"
     ],
     "food": [
+      "finlex_2480627",
       "finlex_1213210",
+      "finlex_27712",
       "enwiki_7089"
     ],
     "foods": [
       "finlex_36858"
     ],
+    "footwear": [
+      "finlex_18998781"
+    ],
     "foreign": [
+      "finlex_28897",
       "enwiki_3538",
       "enwiki_5436",
       "enwiki_5602",
@@ -2673,26 +4492,37 @@
       "enwiki_1841"
     ],
     "form": [
+      "finlex_18168380",
       "finlex_517416",
       "enwiki_3205",
       "enwiki_15378"
+    ],
+    "formally": [
+      "finlex_1277018"
     ],
     "formations": [
       "finlex_22131"
     ],
     "formed": [
+      "finlex_5987",
       "enwiki_5637"
     ],
     "formerly": [
       "finlex_1955",
       "finlex_7492859",
+      "finlex_63554945",
       "enwiki_1488"
     ],
     "formula": [
       "finlex_3047554"
     ],
+    "fortinet": [
+      "finlex_2093911"
+    ],
     "forum": [
-      "finlex_12825230"
+      "finlex_12825230",
+      "finlex_2206608",
+      "finlex_1196634"
     ],
     "forwards": [
       "finlex_223968"
@@ -2700,9 +4530,17 @@
     "fossil": [
       "finlex_22131"
     ],
+    "found": [
+      "finlex_24580536"
+    ],
     "founded": [
+      "finlex_200825",
       "finlex_2152506",
+      "finlex_885066",
+      "finlex_2480627",
       "finlex_22591",
+      "finlex_685222",
+      "finlex_47443042",
       "finlex_914869",
       "enwiki_6639",
       "enwiki_13945"
@@ -2714,18 +4552,24 @@
       "enwiki_5839"
     ],
     "framework": [
+      "finlex_1291335",
       "finlex_27403620"
     ],
     "franc": [
       "enwiki_5663"
     ],
+    "france": [
+      "finlex_749262"
+    ],
     "francisco": [
+      "finlex_39111480",
       "finlex_2420207",
       "finlex_246920"
     ],
     "frank": [
       "finlex_1797740",
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_26200645"
     ],
     "free": [
       "finlex_28249265",
@@ -2737,10 +4581,15 @@
       "finlex_588316"
     ],
     "freight": [
+      "finlex_3784265",
       "enwiki_1942"
     ],
     "french": [
       "finlex_3230405",
+      "finlex_749262",
+      "finlex_18499106",
+      "finlex_858708",
+      "finlex_33853117",
       "finlex_2332769"
     ],
     "frequency": [
@@ -2752,9 +4601,23 @@
     "frg": [
       "enwiki_11934"
     ],
+    "fruit": [
+      "finlex_57561"
+    ],
+    "fsb": [
+      "finlex_22263201"
+    ],
+    "ftnt": [
+      "finlex_2093911"
+    ],
     "fuel": [
+      "finlex_608623",
+      "finlex_1242478",
       "finlex_22131",
       "enwiki_8540"
+    ],
+    "fuels": [
+      "finlex_306926"
     ],
     "fully": [
       "finlex_54229"
@@ -2774,15 +4637,26 @@
       "enwiki_14412"
     ],
     "funds": [
+      "finlex_1491847",
       "finlex_768158",
       "enwiki_10333"
     ],
     "futures": [
       "finlex_c_1966872250",
+      "finlex_63871140",
       "finlex_223968"
+    ],
+    "g20": [
+      "finlex_2206608"
+    ],
+    "gaisha": [
+      "finlex_30984"
     ],
     "gallium": [
       "enwiki_3760"
+    ],
+    "gamble": [
+      "finlex_19629560"
     ],
     "game": [
       "enwiki_12283"
@@ -2794,16 +4668,26 @@
     ],
     "gas": [
       "finlex_284749",
+      "finlex_1711438",
       "finlex_18848197",
+      "finlex_1922948",
       "finlex_832128",
       "finlex_22131",
+      "finlex_198072",
       "enwiki_4924"
+    ],
+    "gasoline": [
+      "finlex_23639"
     ],
     "gate": [
       "enwiki_5637"
     ],
+    "gbm": [
+      "finlex_203523"
+    ],
     "gbp": [
-      "finlex_4484"
+      "finlex_4484",
+      "finlex_27734710"
     ],
     "gdp": [
       "finlex_12594",
@@ -2818,6 +4702,11 @@
     "gdr": [
       "enwiki_11934"
     ],
+    "general": [
+      "finlex_700316",
+      "finlex_633389",
+      "finlex_52108"
+    ],
     "generates": [
       "enwiki_3698",
       "enwiki_5483"
@@ -2828,37 +4717,45 @@
     "geological": [
       "finlex_22131"
     ],
+    "geometric": [
+      "finlex_203523"
+    ],
     "geopoliticsandsovereignmacro": [
+      "finlex_262233",
+      "finlex_c_881058735",
       "finlex_317064",
+      "finlex_32079419",
       "finlex_217152",
+      "finlex_48847",
       "finlex_411315",
+      "finlex_c_3550963250",
+      "finlex_193717",
+      "finlex_2206608",
+      "finlex_1196634",
+      "finlex_19283335",
       "finlex_12594",
+      "finlex_13681",
+      "finlex_1307966",
+      "finlex_1277018",
+      "finlex_33853117",
       "finlex_166346",
       "finlex_24849",
       "finlex_1817091",
-      "finlex_64489",
-      "finlex_11420440",
-      "finlex_29005",
-      "finlex_59570",
-      "finlex_29323",
-      "finlex_48113",
-      "finlex_55551",
-      "enwiki_4810",
-      "enwiki_5663",
-      "enwiki_9895",
-      "enwiki_1841",
-      "enwiki_1094",
-      "enwiki_3698",
-      "enwiki_5195",
-      "enwiki_5839",
-      "enwiki_5556",
-      "enwiki_5578"
+      "finlex_341993",
+      "finlex_603304",
+      "finlex_5461800",
+      "finlex_64489"
     ],
     "george": [
       "finlex_679379"
     ],
     "german": [
+      "finlex_274294",
+      "finlex_10034181",
+      "finlex_276773",
+      "finlex_168632",
       "finlex_2332769",
+      "finlex_20563054",
       "enwiki_14130"
     ],
     "germany": [
@@ -2875,32 +4772,42 @@
       "finlex_2697304",
       "finlex_37412"
     ],
+    "glncy": [
+      "finlex_24580536"
+    ],
     "global": [
-      "finlex_6896005"
+      "finlex_13724354",
+      "finlex_6896005",
+      "finlex_19283335",
+      "finlex_1922948",
+      "finlex_197867",
+      "finlex_651269"
     ],
     "globalfinancialregulation": [
       "finlex_38055",
+      "finlex_1291335",
       "finlex_27403620",
       "finlex_c_1966872250",
+      "finlex_30814208",
       "finlex_c_157288638",
+      "finlex_30554781",
       "finlex_164394",
+      "finlex_10034181",
+      "finlex_27734710",
       "finlex_12481308",
+      "finlex_22263201",
       "finlex_164397",
       "finlex_c_2501117671",
       "finlex_15251",
       "finlex_c_916771474",
+      "finlex_1184385",
+      "finlex_9175348",
+      "finlex_c_535820986",
       "finlex_67031",
-      "finlex_c_3450798330",
-      "finlex_c_620902154",
-      "enwiki_3671",
-      "enwiki_5598",
-      "enwiki_3538",
-      "enwiki_5436",
-      "enwiki_5602",
-      "enwiki_8059",
-      "enwiki_12137",
-      "enwiki_6007",
-      "enwiki_15368"
+      "finlex_439958",
+      "finlex_1710990",
+      "finlex_28897",
+      "finlex_c_3450798330"
     ],
     "glycine": [
       "finlex_62784"
@@ -2914,6 +4821,9 @@
       "finlex_335244"
     ],
     "goods": [
+      "finlex_858708",
+      "finlex_2299695",
+      "finlex_19629560",
       "finlex_64489",
       "enwiki_4810"
     ],
@@ -2925,6 +4835,7 @@
     ],
     "government": [
       "finlex_164394",
+      "finlex_17686310",
       "finlex_55551",
       "enwiki_9351",
       "enwiki_5436"
@@ -2934,6 +4845,9 @@
     ],
     "grade": [
       "finlex_797304"
+    ],
+    "grades": [
+      "finlex_1242478"
     ],
     "grain": [
       "finlex_20656228",
@@ -2948,6 +4862,12 @@
     ],
     "grasses": [
       "finlex_36858"
+    ],
+    "gray": [
+      "finlex_30042"
+    ],
+    "great": [
+      "finlex_19283335"
     ],
     "greece": [
       "enwiki_12113"
@@ -2971,6 +4891,9 @@
     "grey": [
       "finlex_31743"
     ],
+    "gripped": [
+      "finlex_262233"
+    ],
     "gross": [
       "finlex_12594",
       "enwiki_3698",
@@ -2984,15 +4907,30 @@
       "enwiki_7089"
     ],
     "group": [
+      "finlex_200825",
+      "finlex_1227223",
       "finlex_7492859",
+      "finlex_3854196",
+      "finlex_2206608",
+      "finlex_1196634",
       "finlex_335244",
       "finlex_44614066",
+      "finlex_840432",
+      "finlex_26989",
+      "finlex_25866628",
       "finlex_1845551",
       "finlex_36858",
       "enwiki_5637"
     ],
+    "grows": [
+      "finlex_36806"
+    ],
     "growth": [
+      "finlex_26818",
       "enwiki_5556"
+    ],
+    "grumman": [
+      "finlex_216886"
     ],
     "guinea": [
       "enwiki_9371",
@@ -3004,6 +4942,9 @@
     "had": [
       "finlex_2920691",
       "enwiki_2070"
+    ],
+    "haeng": [
+      "finlex_749269"
     ],
     "haithabu": [
       "enwiki_14130"
@@ -3034,24 +4975,45 @@
       "finlex_392350"
     ],
     "headquartered": [
+      "finlex_37665564",
       "finlex_47489893",
+      "finlex_932897",
       "finlex_856",
+      "finlex_1929321",
+      "finlex_17555269",
       "finlex_700143",
       "finlex_7492859",
+      "finlex_235526",
+      "finlex_2339177",
+      "finlex_287792",
+      "finlex_4846353",
+      "finlex_2420169",
       "finlex_18848197",
+      "finlex_77543",
+      "finlex_2093911",
+      "finlex_633389",
+      "finlex_225721",
+      "finlex_40379651",
       "finlex_14617",
       "finlex_166826",
       "finlex_66527",
-      "finlex_378791",
-      "finlex_19001",
-      "finlex_74384",
-      "finlex_39120",
-      "finlex_22591",
-      "finlex_1213210",
-      "finlex_256913",
-      "finlex_2420207",
-      "finlex_5533631",
-      "finlex_246920"
+      "finlex_1209923",
+      "finlex_8609564"
+    ],
+    "headquarters": [
+      "finlex_303749",
+      "finlex_1012668"
+    ],
+    "health": [
+      "finlex_488730",
+      "finlex_10377597"
+    ],
+    "healthcare": [
+      "finlex_10377597",
+      "finlex_2339177"
+    ],
+    "heating": [
+      "finlex_1242478"
     ],
     "heavily": [
       "enwiki_3698",
@@ -3064,6 +5026,8 @@
       "enwiki_14130"
     ],
     "hedge": [
+      "finlex_1491847",
+      "finlex_63871140",
       "enwiki_14412"
     ],
     "hei": [
@@ -3072,18 +5036,31 @@
     "held": [
       "finlex_3992138"
     ],
+    "hennessy": [
+      "finlex_858708"
+    ],
+    "hepburn": [
+      "finlex_30984"
+    ],
+    "heritage": [
+      "finlex_4846353"
+    ],
     "hertfordshire": [
       "enwiki_13945"
+    ],
+    "heston": [
+      "finlex_10163132"
     ],
     "hft": [
       "finlex_23550923"
     ],
     "high": [
       "finlex_23550923",
+      "finlex_13681",
       "finlex_2920691",
+      "finlex_26818",
       "enwiki_3760",
-      "enwiki_5598",
-      "enwiki_13681"
+      "enwiki_5598"
     ],
     "highly": [
       "finlex_2697304",
@@ -3095,6 +5072,8 @@
       "enwiki_15578"
     ],
     "hill": [
+      "finlex_200825",
+      "finlex_651269",
       "enwiki_5637"
     ],
     "hip": [
@@ -3105,20 +5084,51 @@
       "enwiki_13945",
       "enwiki_13294"
     ],
+    "hkd": [
+      "finlex_476255"
+    ],
+    "hkma": [
+      "finlex_476255"
+    ],
+    "hogs": [
+      "finlex_c_3672243128"
+    ],
     "holding": [
       "finlex_47489893",
+      "finlex_326512",
       "finlex_c_2243306594",
-      "finlex_7601602"
+      "finlex_17555269",
+      "finlex_7601602",
+      "finlex_1199246",
+      "finlex_1711438",
+      "finlex_858708",
+      "finlex_863660",
+      "finlex_198072",
+      "finlex_914925"
     ],
     "holdings": [
       "finlex_7492859",
-      "finlex_18848197"
+      "finlex_18848197",
+      "finlex_322572"
     ],
     "holds": [
       "enwiki_14412"
     ],
+    "home": [
+      "finlex_c_1004982614"
+    ],
+    "hon": [
+      "finlex_225721"
+    ],
     "honduras": [
       "enwiki_13399"
+    ],
+    "honeywell": [
+      "finlex_225721"
+    ],
+    "hong": [
+      "finlex_476255",
+      "finlex_378691"
     ],
     "hop": [
       "enwiki_5637"
@@ -3129,12 +5139,18 @@
     "hormuz": [
       "finlex_29005"
     ],
+    "hotel": [
+      "finlex_341993"
+    ],
     "houston": [
       "enwiki_10166"
     ],
     "how": [
       "finlex_148633",
       "enwiki_4116"
+    ],
+    "hsbc": [
+      "finlex_322572"
     ],
     "human": [
       "enwiki_5391"
@@ -3143,13 +5159,17 @@
       "finlex_604727"
     ],
     "hydrocarbon": [
-      "finlex_319730"
+      "finlex_319730",
+      "finlex_4846353"
     ],
     "hydroxide": [
       "enwiki_3251"
     ],
+    "hyg": [
+      "finlex_316732"
+    ],
     "hyperinflation": [
-      "enwiki_13681"
+      "finlex_13681"
     ],
     "hypermarkets": [
       "finlex_33589"
@@ -3166,12 +5186,23 @@
     "ibkr": [
       "finlex_44614066"
     ],
+    "ibm": [
+      "finlex_40379651"
+    ],
     "ice": [
       "finlex_7429730",
       "finlex_21560",
-      "finlex_12057894"
+      "finlex_12057894",
+      "finlex_9175348"
+    ],
+    "iceberg": [
+      "finlex_c_1850965614"
+    ],
+    "idr": [
+      "finlex_262233"
     ],
     "idx": [
+      "finlex_1929321",
       "finlex_c_2501117671",
       "finlex_3879756"
     ],
@@ -3185,17 +5216,23 @@
       "finlex_27403620"
     ],
     "illinois": [
+      "finlex_37665564",
       "finlex_7492859",
       "enwiki_14849"
     ],
     "imf": [
-      "finlex_15251"
+      "finlex_15251",
+      "finlex_28897"
     ],
     "immensely": [
       "enwiki_657"
     ],
+    "implementation": [
+      "finlex_4438311"
+    ],
     "implied": [
-      "finlex_253568"
+      "finlex_253568",
+      "finlex_1533070"
     ],
     "import": [
       "finlex_55551"
@@ -3210,36 +5247,66 @@
     "imposed": [
       "finlex_55551"
     ],
+    "impossible": [
+      "finlex_1307966"
+    ],
     "inc": [
+      "finlex_37665564",
       "finlex_1955",
+      "finlex_1945604",
       "finlex_47489893",
+      "finlex_13724354",
       "finlex_856",
+      "finlex_17555269",
+      "finlex_885066",
+      "finlex_11678999",
       "finlex_668125",
       "finlex_51746",
       "finlex_7492859",
+      "finlex_2420169",
       "finlex_12481308",
       "finlex_588316",
       "finlex_335244",
+      "finlex_225721",
       "finlex_44614066",
       "finlex_7429730",
-      "finlex_5533631",
-      "finlex_246920"
+      "finlex_435598",
+      "finlex_8609564",
+      "finlex_37231747",
+      "finlex_18998781",
+      "finlex_5617513"
     ],
     "included": [
       "enwiki_5598"
+    ],
+    "including": [
+      "finlex_2093911",
+      "finlex_4438311",
+      "finlex_1184796",
+      "finlex_3606600"
     ],
     "inco": [
       "finlex_21274"
     ],
     "income": [
+      "finlex_c_3355096709",
       "enwiki_9895",
       "enwiki_5452",
       "enwiki_5598"
     ],
     "incorporated": [
       "finlex_1955",
+      "finlex_1171728",
+      "finlex_4504149",
+      "finlex_19629560",
       "finlex_256913",
-      "finlex_1845551"
+      "finlex_47768",
+      "finlex_1845551",
+      "finlex_1913376"
+    ],
+    "increase": [
+      "finlex_48847",
+      "finlex_700316"
     ],
     "increases": [
       "enwiki_9308"
@@ -3247,9 +5314,31 @@
     "increasing": [
       "enwiki_7446"
     ],
+    "inda": [
+      "finlex_439958"
+    ],
+    "independent": [
+      "finlex_30814208",
+      "finlex_1184385"
+    ],
     "index": [
+      "finlex_3784265",
       "finlex_217152",
+      "finlex_1168198",
+      "finlex_603304",
+      "finlex_5461800",
       "finlex_934837"
+    ],
+    "indexes": [
+      "finlex_5461800"
+    ],
+    "india": [
+      "finlex_38393",
+      "finlex_277069",
+      "finlex_439958"
+    ],
+    "indicators": [
+      "finlex_5461800"
     ],
     "individual": [
       "finlex_447844"
@@ -3262,11 +5351,15 @@
       "enwiki_14647"
     ],
     "indonesian": [
+      "finlex_1929321",
       "finlex_5101660",
       "finlex_4474850",
       "finlex_3879756"
     ],
     "industrial": [
+      "finlex_52108",
+      "finlex_1922948",
+      "finlex_168632",
       "enwiki_14971"
     ],
     "industries": [
@@ -3274,31 +5367,43 @@
       "enwiki_14971"
     ],
     "industry": [
+      "finlex_7664801",
       "finlex_12481308",
       "enwiki_13294",
       "enwiki_14552"
     ],
     "inflation": [
+      "finlex_700316",
+      "finlex_13681",
+      "finlex_153390",
+      "finlex_26818",
       "enwiki_5382",
       "enwiki_9308",
       "enwiki_9307",
-      "enwiki_5556",
-      "enwiki_13681"
+      "enwiki_5556"
     ],
     "informally": [
       "enwiki_3960"
     ],
+    "information": [
+      "finlex_3459630"
+    ],
     "infrastructure": [
-      "finlex_6896005"
+      "finlex_6896005",
+      "finlex_3854196"
     ],
     "ing": [
       "finlex_18933266"
     ],
     "initially": [
-      "finlex_2152506"
+      "finlex_2152506",
+      "finlex_38393"
     ],
     "input": [
       "finlex_253568"
+    ],
+    "inr": [
+      "finlex_277069"
     ],
     "insider": [
       "enwiki_15368"
@@ -3310,40 +5415,69 @@
       "enwiki_5666"
     ],
     "institutional": [
+      "finlex_c_881058735",
       "finlex_c_505389850",
       "finlex_c_2243306594",
+      "finlex_c_2411804460",
       "finlex_c_1731291532",
       "finlex_c_1966872250",
+      "finlex_c_2367124506",
+      "finlex_c_3550963250",
+      "finlex_c_3355096709",
+      "finlex_c_1850965614",
       "finlex_c_2501117671",
+      "finlex_435598",
+      "finlex_c_3672243128",
       "finlex_c_916771474",
+      "finlex_c_1665620415",
+      "finlex_c_2619354690",
+      "finlex_c_4030546902",
       "finlex_c_3837004934",
+      "finlex_c_535820986",
+      "finlex_c_3003784773",
       "finlex_c_2845591296",
-      "finlex_c_3450798330",
-      "finlex_c_620902154"
+      "finlex_c_3098898677",
+      "finlex_c_1004982614",
+      "finlex_c_3450798330"
     ],
     "institutions": [
       "finlex_411315",
       "finlex_768158"
     ],
     "instrument": [
-      "finlex_253568"
+      "finlex_253568",
+      "finlex_1194185"
     ],
     "instruments": [
       "finlex_c_2243306594",
       "finlex_c_1731291532",
+      "finlex_c_2367124506",
+      "finlex_c_1850965614",
       "finlex_4017931",
+      "finlex_c_3672243128",
       "finlex_c_916771474",
+      "finlex_c_1665620415",
+      "finlex_c_2619354690",
+      "finlex_c_4030546902",
       "finlex_c_3837004934",
+      "finlex_c_535820986",
+      "finlex_c_3098898677",
+      "finlex_47768",
+      "finlex_c_1004982614",
       "finlex_c_620902154"
     ],
     "insurance": [
-      "finlex_164394"
+      "finlex_164394",
+      "finlex_685222"
     ],
     "intc": [
       "finlex_14617"
     ],
     "intel": [
       "finlex_14617"
+    ],
+    "intelligence": [
+      "finlex_47443042"
     ],
     "interactive": [
       "finlex_44614066"
@@ -3358,7 +5492,10 @@
       "finlex_768158"
     ],
     "intergovernmental": [
-      "finlex_166346"
+      "finlex_2206608",
+      "finlex_1196634",
+      "finlex_166346",
+      "finlex_33873"
     ],
     "intermediate": [
       "finlex_797304"
@@ -3367,50 +5504,96 @@
       "enwiki_8540"
     ],
     "international": [
+      "finlex_1945604",
+      "finlex_2405",
+      "finlex_1929321",
       "finlex_317064",
       "finlex_38055",
+      "finlex_32079419",
+      "finlex_22263201",
+      "finlex_225721",
+      "finlex_40379651",
+      "finlex_1307966",
       "finlex_15251",
+      "finlex_1012668",
+      "finlex_37231747",
       "finlex_1817091",
+      "finlex_2911169",
+      "finlex_33873",
       "enwiki_5598",
       "enwiki_5436"
     ],
+    "internet": [
+      "finlex_2420169"
+    ],
     "intrauterine": [
       "enwiki_15378"
+    ],
+    "intu": [
+      "finlex_1184796"
+    ],
+    "intuit": [
+      "finlex_1184796"
     ],
     "inverted": [
       "finlex_4017931"
     ],
     "investing": [
+      "finlex_56143259",
       "finlex_2920691"
     ],
     "investment": [
+      "finlex_12207828",
       "finlex_2152506",
+      "finlex_885066",
       "finlex_7601602",
       "finlex_207299",
+      "finlex_1491847",
+      "finlex_56143259",
       "finlex_679379",
       "finlex_2697304",
       "finlex_335244",
+      "finlex_3459630",
+      "finlex_435598",
       "finlex_1817091",
+      "finlex_39111480",
       "finlex_417044",
       "finlex_3992138",
+      "finlex_948888",
       "finlex_11420440",
+      "finlex_25866628",
       "finlex_148633",
       "enwiki_14412"
     ],
+    "investor": [
+      "finlex_1710990"
+    ],
+    "investors": [
+      "finlex_435598"
+    ],
     "invests": [
+      "finlex_13724354",
+      "finlex_39111480",
       "finlex_11420440"
     ],
     "invisible": [
       "enwiki_15382"
     ],
     "involved": [
+      "finlex_306926",
       "enwiki_14552"
     ],
     "involves": [
       "enwiki_9307"
     ],
+    "ipa": [
+      "finlex_30984"
+    ],
     "iran": [
       "finlex_29005"
+    ],
+    "ireland": [
+      "finlex_1012668"
     ],
     "irish": [
       "enwiki_15614"
@@ -3429,6 +5612,12 @@
     "israeli": [
       "enwiki_15123"
     ],
+    "issued": [
+      "finlex_3784265"
+    ],
+    "issuer": [
+      "finlex_1138173"
+    ],
     "issuing": [
       "finlex_492355"
     ],
@@ -3445,11 +5634,21 @@
     "items": [
       "enwiki_15382"
     ],
+    "itself": [
+      "finlex_5740025"
+    ],
     "iud": [
       "enwiki_15378"
     ],
     "iupac": [
-      "enwiki_904"
+      "finlex_904"
+    ],
+    "iwm": [
+      "finlex_18499106",
+      "finlex_c_535820986"
+    ],
+    "jaaa": [
+      "finlex_18168380"
     ],
     "jakarta": [
       "finlex_700143"
@@ -3467,11 +5666,24 @@
       "finlex_188155",
       "enwiki_15578"
     ],
+    "japanese": [
+      "finlex_26989",
+      "finlex_30984"
+    ],
+    "jawi": [
+      "finlex_545677"
+    ],
     "jay": [
       "finlex_35988632"
     ],
     "jerome": [
       "finlex_35988632"
+    ],
+    "jersey": [
+      "finlex_30874304"
+    ],
+    "jid": [
+      "finlex_30984"
     ],
     "jnj": [
       "finlex_166826"
@@ -3479,28 +5691,51 @@
     "johnson": [
       "finlex_166826"
     ],
+    "joint": [
+      "finlex_341993"
+    ],
     "jonathan": [
       "enwiki_15614"
     ],
+    "jota": [
+      "finlex_30984"
+    ],
+    "jpm": [
+      "finlex_26200645"
+    ],
     "jpy": [
       "finlex_188155",
-      "finlex_7601602"
+      "finlex_7601602",
+      "finlex_1196634",
+      "finlex_38393",
+      "finlex_341993",
+      "finlex_191354"
     ],
     "july": [
       "finlex_679421"
     ],
     "june": [
       "finlex_161947",
-      "finlex_1797740"
+      "finlex_1797740",
+      "finlex_1291335"
     ],
     "just": [
       "enwiki_5382"
+    ],
+    "kabushiki": [
+      "finlex_30984"
+    ],
+    "kalman": [
+      "finlex_180855"
     ],
     "kee": [
       "finlex_1838387"
     ],
     "kelly": [
       "finlex_3047554"
+    ],
+    "ken": [
+      "finlex_191354"
     ],
     "kilometer": [
       "finlex_24849"
@@ -3513,26 +5748,71 @@
     ],
     "kingdom": [
       "finlex_4484",
-      "finlex_223968"
+      "finlex_223968",
+      "finlex_2474012"
+    ],
+    "kkr": [
+      "finlex_435598"
+    ],
+    "kla": [
+      "finlex_3168991"
+    ],
+    "klac": [
+      "finlex_3168991"
     ],
     "known": [
+      "finlex_488730",
+      "finlex_37665564",
       "finlex_856",
       "finlex_317064",
       "finlex_54229",
+      "finlex_203523",
       "finlex_250251",
+      "finlex_378691",
+      "finlex_1307966",
       "finlex_44614066",
+      "finlex_180855",
+      "finlex_435598",
       "finlex_20656228",
       "finlex_517416",
       "finlex_934837",
+      "finlex_37398",
       "enwiki_2634",
       "enwiki_15378",
       "enwiki_1488"
+    ],
+    "kohlberg": [
+      "finlex_435598"
+    ],
+    "kong": [
+      "finlex_476255",
+      "finlex_378691"
+    ],
+    "korea": [
+      "finlex_1138173"
+    ],
+    "korean": [
+      "finlex_1138173",
+      "finlex_46445426"
+    ],
+    "kravis": [
+      "finlex_435598"
+    ],
+    "krw": [
+      "finlex_262233",
+      "finlex_1138173"
+    ],
+    "laboratories": [
+      "finlex_488730"
     ],
     "laboratory": [
       "enwiki_4924"
     ],
     "lake": [
       "enwiki_14849"
+    ],
+    "lam": [
+      "finlex_4841974"
     ],
     "land": [
       "finlex_3481010"
@@ -3548,6 +5828,7 @@
     ],
     "largest": [
       "finlex_5101660",
+      "finlex_1922948",
       "finlex_223968",
       "finlex_21559",
       "finlex_1100754",
@@ -3564,13 +5845,20 @@
     "late": [
       "enwiki_9021"
     ],
+    "latex": [
+      "finlex_38393"
+    ],
     "latin": [
       "finlex_125293",
+      "finlex_30042",
       "enwiki_5839",
       "enwiki_9339"
     ],
     "law": [
       "finlex_67031"
+    ],
+    "layers": [
+      "finlex_5987"
     ],
     "leading": [
       "finlex_166346",
@@ -3579,13 +5867,20 @@
     "leafy": [
       "finlex_20656228"
     ],
+    "lean": [
+      "finlex_c_3672243128"
+    ],
     "least": [
       "enwiki_9895"
     ],
     "led": [
       "enwiki_10166"
     ],
+    "leez": [
+      "finlex_37231747"
+    ],
     "legal": [
+      "finlex_1012668",
       "enwiki_9082"
     ],
     "legally": [
@@ -3606,10 +5901,17 @@
     ],
     "level": [
       "finlex_217152",
+      "finlex_700316",
       "finlex_29323"
+    ],
+    "liabilities": [
+      "finlex_628925"
     ],
     "lies": [
       "finlex_29005"
+    ],
+    "life": [
+      "finlex_9814285"
     ],
     "like": [
       "enwiki_8059"
@@ -3618,14 +5920,38 @@
       "finlex_758905"
     ],
     "limited": [
+      "finlex_200825",
+      "finlex_1171728",
+      "finlex_287792",
+      "finlex_840432",
       "finlex_1101488",
       "finlex_463574"
+    ],
+    "lin": [
+      "finlex_1922948"
+    ],
+    "linde": [
+      "finlex_1922948"
+    ],
+    "linear": [
+      "finlex_180855"
     ],
     "linked": [
       "finlex_c_505389850",
       "finlex_c_2243306594",
+      "finlex_c_2411804460",
       "finlex_c_1731291532",
+      "finlex_c_2367124506",
+      "finlex_c_1850965614",
+      "finlex_c_3672243128",
+      "finlex_c_1665620415",
+      "finlex_c_2619354690",
+      "finlex_c_4030546902",
       "finlex_c_3837004934",
+      "finlex_c_535820986",
+      "finlex_c_3003784773",
+      "finlex_c_3098898677",
+      "finlex_c_1004982614",
       "finlex_c_620902154"
     ],
     "liquefied": [
@@ -3644,44 +5970,55 @@
       "finlex_447844"
     ],
     "list": [
+      "finlex_932897",
       "finlex_12057894"
     ],
     "listed": [
+      "finlex_1171728",
       "finlex_21559"
     ],
     "listedcorporationsandfortune500": [
+      "finlex_7664801",
+      "finlex_488730",
+      "finlex_37665564",
       "finlex_1955",
       "finlex_c_505389850",
+      "finlex_1945604",
+      "finlex_32058290",
       "finlex_47489893",
       "finlex_90451",
+      "finlex_326512",
+      "finlex_12207828",
+      "finlex_932897",
+      "finlex_2405",
+      "finlex_13724354",
       "finlex_856",
       "finlex_c_2243306594",
+      "finlex_1929321",
+      "finlex_17555269",
+      "finlex_c_2411804460",
       "finlex_5101660",
       "finlex_700143",
       "finlex_347756",
       "finlex_4474850",
-      "finlex_2152506",
-      "finlex_18933266",
-      "finlex_6896005",
-      "finlex_668125",
-      "finlex_284749",
-      "finlex_51746",
-      "finlex_207299",
-      "finlex_7492859",
-      "finlex_319730",
-      "finlex_446056",
-      "finlex_758905",
-      "finlex_18848197",
-      "finlex_588316",
-      "finlex_335244"
+      "finlex_200825"
     ],
     "lit": [
       "finlex_4474850",
+      "finlex_274294",
+      "finlex_322572",
+      "finlex_1256958",
       "finlex_1101488"
     ],
     "lithium": [
       "finlex_17561",
       "enwiki_3251"
+    ],
+    "litterman": [
+      "finlex_22833742"
+    ],
+    "live": [
+      "finlex_63871140"
     ],
     "lived": [
       "enwiki_2634"
@@ -3704,6 +6041,9 @@
     "lng": [
       "finlex_832128"
     ],
+    "loan": [
+      "finlex_18168380"
+    ],
     "located": [
       "enwiki_5473",
       "enwiki_9317",
@@ -3712,20 +6052,36 @@
     "lockheed": [
       "finlex_66527"
     ],
+    "logistics": [
+      "finlex_39111480"
+    ],
+    "logo": [
+      "finlex_733451"
+    ],
     "london": [
-      "finlex_223968"
+      "finlex_223968",
+      "finlex_197867"
     ],
     "long": [
+      "finlex_1822603",
       "finlex_59570",
       "enwiki_15378"
     ],
     "loss": [
       "finlex_148633"
     ],
+    "louis": [
+      "finlex_858708"
+    ],
     "louise": [
       "finlex_627769"
     ],
+    "louvre": [
+      "finlex_1277018"
+    ],
     "low": [
+      "finlex_1242478",
+      "finlex_153390",
       "enwiki_9895"
     ],
     "lower": [
@@ -3736,9 +6092,39 @@
       "finlex_463574",
       "enwiki_12257"
     ],
+    "lqd": [
+      "finlex_316732"
+    ],
+    "lrcx": [
+      "finlex_4841974"
+    ],
+    "lse": [
+      "finlex_197867"
+    ],
+    "lseg": [
+      "finlex_197867"
+    ],
+    "ltd": [
+      "finlex_46445426"
+    ],
+    "lumber": [
+      "finlex_59399"
+    ],
     "lustrous": [
       "finlex_21274",
       "finlex_23319"
+    ],
+    "luxury": [
+      "finlex_858708"
+    ],
+    "lvmh": [
+      "finlex_858708"
+    ],
+    "machines": [
+      "finlex_40379651"
+    ],
+    "macroeconomy": [
+      "finlex_153390"
     ],
     "made": [
       "enwiki_7089"
@@ -3753,23 +6139,45 @@
     "major": [
       "enwiki_5436"
     ],
+    "majority": [
+      "finlex_290527",
+      "finlex_20563054"
+    ],
     "maker": [
       "finlex_447844"
     ],
     "makes": [
+      "finlex_22263201",
+      "finlex_3168991",
       "enwiki_14412"
     ],
     "malacca": [
       "finlex_59570"
+    ],
+    "malay": [
+      "finlex_545677"
+    ],
+    "malaysia": [
+      "finlex_545677"
+    ],
+    "malaysian": [
+      "finlex_545677"
     ],
     "malleable": [
       "finlex_125293",
       "finlex_23324"
     ],
     "management": [
+      "finlex_13724354",
       "finlex_2152506",
+      "finlex_885066",
       "finlex_395888",
-      "finlex_2420207"
+      "finlex_18499106",
+      "finlex_2420207",
+      "finlex_31830044"
+    ],
+    "managers": [
+      "finlex_5461800"
     ],
     "manages": [
       "enwiki_5666"
@@ -3780,8 +6188,14 @@
     "mandiri": [
       "finlex_700143"
     ],
+    "manhattan": [
+      "finlex_62304"
+    ],
     "manual": [
       "finlex_12057894"
+    ],
+    "manufactured": [
+      "finlex_56509"
     ],
     "manufacturer": [
       "finlex_6896005",
@@ -3789,13 +6203,22 @@
       "finlex_66527"
     ],
     "manufactures": [
-      "finlex_18933266"
+      "finlex_18933266",
+      "finlex_4504149",
+      "finlex_216886"
     ],
     "manufacturing": [
-      "finlex_463574"
+      "finlex_7664801",
+      "finlex_2299695",
+      "finlex_463574",
+      "finlex_306926"
     ],
     "many": [
+      "finlex_27712",
       "enwiki_1841"
+    ],
+    "marathon": [
+      "finlex_1209923"
     ],
     "march": [
       "finlex_161947",
@@ -3804,12 +6227,16 @@
     "market": [
       "finlex_28249265",
       "finlex_113515",
+      "finlex_1491847",
+      "finlex_3854196",
       "finlex_8307819",
       "finlex_593155",
       "finlex_12594",
       "finlex_447844",
       "finlex_21559",
       "finlex_2727698",
+      "finlex_9175348",
+      "finlex_1421793",
       "enwiki_9021",
       "enwiki_1094",
       "enwiki_3671",
@@ -3818,11 +6245,19 @@
       "enwiki_14702",
       "enwiki_15578"
     ],
+    "marketing": [
+      "finlex_1209923"
+    ],
     "markets": [
+      "finlex_30554781",
+      "finlex_4438311",
       "finlex_c_916771474"
     ],
     "marriner": [
       "finlex_774697"
+    ],
+    "marsh": [
+      "finlex_8609564"
     ],
     "martin": [
       "finlex_66527",
@@ -3830,6 +6265,12 @@
     ],
     "mas": [
       "finlex_287797"
+    ],
+    "mass": [
+      "finlex_303749"
+    ],
+    "massachusetts": [
+      "finlex_1913376"
     ],
     "mastercard": [
       "finlex_378791"
@@ -3839,11 +6280,15 @@
       "enwiki_15368"
     ],
     "mathematical": [
+      "finlex_22833742",
       "finlex_113515",
-      "finlex_250251"
+      "finlex_250251",
+      "finlex_10163132",
+      "finlex_734434"
     ],
     "mathematics": [
       "finlex_253568",
+      "finlex_2183186",
       "enwiki_12316"
     ],
     "maturity": [
@@ -3852,25 +6297,64 @@
     "max": [
       "finlex_62784"
     ],
+    "maximum": [
+      "finlex_c_1665620415"
+    ],
+    "mayfield": [
+      "finlex_685222"
+    ],
     "mays": [
       "finlex_20656228"
     ],
+    "mbb": [
+      "finlex_1194185"
+    ],
     "mbs": [
+      "finlex_1194185",
       "finlex_7235622"
     ],
     "mcchesney": [
       "finlex_679421"
     ],
+    "mcd": [
+      "finlex_2480627"
+    ],
+    "mcdonald": [
+      "finlex_2480627"
+    ],
+    "mcgraw": [
+      "finlex_651269"
+    ],
+    "mchp": [
+      "finlex_4504149"
+    ],
+    "mclennan": [
+      "finlex_8609564"
+    ],
     "mcmoran": [
       "finlex_588316"
     ],
+    "mco": [
+      "finlex_863660"
+    ],
+    "mdlz": [
+      "finlex_37231747"
+    ],
+    "mdt": [
+      "finlex_1012668"
+    ],
     "mean": [
-      "finlex_14013014"
+      "finlex_14013014",
+      "finlex_734434"
     ],
     "meanings": [
       "enwiki_5391"
     ],
+    "measurable": [
+      "finlex_56143259"
+    ],
     "measure": [
+      "finlex_2899731",
       "finlex_8307819",
       "finlex_12594",
       "finlex_64489",
@@ -3884,21 +6368,33 @@
       "finlex_8307819"
     ],
     "measures": [
-      "finlex_934837"
+      "finlex_3459630",
+      "finlex_3606600",
+      "finlex_603304",
+      "finlex_934837",
+      "finlex_948888"
     ],
     "mechanical": [
       "enwiki_3292"
     ],
     "media": [
+      "finlex_303749",
       "finlex_175537"
     ],
     "medical": [
-      "finlex_166826"
+      "finlex_488730",
+      "finlex_166826",
+      "finlex_1012668",
+      "finlex_360041"
     ],
     "mediterranean": [
       "enwiki_13299"
     ],
+    "medtronic": [
+      "finlex_1012668"
+    ],
     "member": [
+      "finlex_1710990",
       "enwiki_9317",
       "enwiki_5436",
       "enwiki_5602",
@@ -3912,6 +6408,9 @@
     "membership": [
       "finlex_446056"
     ],
+    "memphis": [
+      "finlex_77543"
+    ],
     "merc": [
       "finlex_351631"
     ],
@@ -3919,17 +6418,29 @@
       "finlex_351631",
       "finlex_7492859"
     ],
+    "merck": [
+      "finlex_30874304"
+    ],
+    "merger": [
+      "finlex_c_2619354690"
+    ],
     "merton": [
       "finlex_113515"
+    ],
+    "mesocarp": [
+      "finlex_57561"
     ],
     "metal": [
       "finlex_223968",
       "finlex_21274",
       "finlex_23319",
-      "finlex_31743"
+      "finlex_30042",
+      "finlex_31743",
+      "finlex_34420"
     ],
     "metallic": [
       "finlex_145352",
+      "finlex_30042",
       "enwiki_8102"
     ],
     "metals": [
@@ -3947,16 +6458,26 @@
       "finlex_47059276"
     ],
     "michigan": [
+      "finlex_360041",
       "enwiki_14849"
     ],
     "micro": [
       "finlex_c_505389850"
+    ],
+    "microchip": [
+      "finlex_4504149"
+    ],
+    "microcontrollers": [
+      "finlex_4504149"
     ],
     "microsoft": [
       "finlex_19001"
     ],
     "middle": [
       "enwiki_5452"
+    ],
+    "midtown": [
+      "finlex_235526"
     ],
     "midwestern": [
       "enwiki_14849"
@@ -3973,6 +6494,15 @@
     "miller": [
       "finlex_679379"
     ],
+    "milpitas": [
+      "finlex_3168991"
+    ],
+    "minato": [
+      "finlex_26989"
+    ],
+    "mined": [
+      "finlex_56509"
+    ],
     "mineral": [
       "enwiki_3251"
     ],
@@ -3981,11 +6511,20 @@
       "enwiki_12181"
     ],
     "mining": [
+      "finlex_7664801",
+      "finlex_200825",
       "finlex_668125",
       "finlex_588316",
       "finlex_1100754"
     ],
+    "ministers": [
+      "finlex_1277018"
+    ],
+    "minneapolis": [
+      "finlex_18581242"
+    ],
     "minnesota": [
+      "finlex_7664801",
       "finlex_1845551"
     ],
     "mix": [
@@ -4004,15 +6543,35 @@
     "mkt": [
       "enwiki_1488"
     ],
+    "mmc": [
+      "finlex_8609564"
+    ],
+    "mmm": [
+      "finlex_7664801"
+    ],
+    "mna": [
+      "finlex_c_2619354690"
+    ],
+    "mobile": [
+      "finlex_20563054"
+    ],
     "model": [
       "finlex_4484",
-      "finlex_113515"
+      "finlex_22833742",
+      "finlex_113515",
+      "finlex_163062",
+      "finlex_18499106",
+      "finlex_10163132"
+    ],
+    "models": [
+      "finlex_5740025"
     ],
     "moderate": [
       "enwiki_5556"
     ],
     "modern": [
-      "finlex_4484"
+      "finlex_4484",
+      "finlex_734434"
     ],
     "moh": [
       "finlex_18848197"
@@ -4020,70 +6579,148 @@
     "momentum": [
       "finlex_2920691"
     ],
+    "mon": [
+      "finlex_37231747"
+    ],
+    "mondel": [
+      "finlex_37231747"
+    ],
+    "mondelez": [
+      "finlex_37231747"
+    ],
     "monetary": [
       "finlex_395888",
+      "finlex_48847",
       "finlex_37412",
       "finlex_12594",
+      "finlex_476255",
       "finlex_15251",
       "finlex_287797",
       "finlex_7235622",
+      "finlex_607593",
       "enwiki_4810",
       "enwiki_5666",
       "enwiki_5598"
     ],
+    "money": [
+      "finlex_193717"
+    ],
     "monitored": [
       "finlex_c_2243306594",
+      "finlex_c_2367124506",
+      "finlex_c_3672243128",
+      "finlex_c_3098898677",
+      "finlex_c_1004982614",
       "finlex_c_620902154"
+    ],
+    "monitoring": [
+      "finlex_40075229"
+    ],
+    "monitors": [
+      "finlex_22263201"
+    ],
+    "monosaccharides": [
+      "finlex_27712"
+    ],
+    "monthly": [
+      "finlex_5461800"
+    ],
+    "moody": [
+      "finlex_863660"
     ],
     "morgan": [
       "finlex_74384"
     ],
+    "mortgage": [
+      "finlex_2099456",
+      "finlex_1194185"
+    ],
+    "mos": [
+      "finlex_56509"
+    ],
     "mostly": [
+      "finlex_306926",
       "enwiki_13399"
+    ],
+    "motion": [
+      "finlex_203523"
+    ],
+    "motor": [
+      "finlex_30984"
     ],
     "mountain": [
       "finlex_47489893"
     ],
+    "mpc": [
+      "finlex_1209923"
+    ],
+    "mpt": [
+      "finlex_734434"
+    ],
+    "mrk": [
+      "finlex_30874304"
+    ],
     "msft": [
       "finlex_19001"
     ],
+    "msung": [
+      "finlex_46445426"
+    ],
     "mtum": [
+      "finlex_56143259",
       "finlex_2920691"
     ],
     "much": [
       "finlex_148633"
     ],
     "multinational": [
+      "finlex_7664801",
+      "finlex_488730",
       "finlex_1955",
       "finlex_47489893",
       "finlex_90451",
+      "finlex_326512",
+      "finlex_932897",
       "finlex_856",
+      "finlex_17555269",
+      "finlex_200825",
       "finlex_2152506",
       "finlex_18933266",
+      "finlex_1313984",
       "finlex_6896005",
+      "finlex_11678999",
+      "finlex_1168160",
       "finlex_284749",
       "finlex_51746",
       "finlex_207299",
+      "finlex_235526",
+      "finlex_303749",
       "finlex_319730",
       "finlex_446056",
-      "finlex_758905",
-      "finlex_18848197",
-      "finlex_335244",
-      "finlex_14617",
-      "finlex_44614066",
-      "finlex_7429730",
-      "finlex_166826",
-      "finlex_378791",
-      "finlex_19001",
-      "finlex_74384",
-      "finlex_39120",
-      "finlex_22591"
+      "finlex_10377597"
+    ],
+    "multiple": [
+      "finlex_18168380"
+    ],
+    "multiplier": [
+      "finlex_193717"
+    ],
+    "myr": [
+      "finlex_545677"
     ],
     "name": [
-      "enwiki_904"
+      "finlex_32058290",
+      "finlex_904",
+      "finlex_17555269",
+      "finlex_2299695",
+      "finlex_56509"
     ],
     "named": [
+      "finlex_10163132",
       "enwiki_4924"
+    ],
+    "namesake": [
+      "finlex_20563054"
     ],
     "nang": [
       "finlex_1838387"
@@ -4099,6 +6736,9 @@
       "enwiki_5195"
     ],
     "national": [
+      "finlex_749262",
+      "finlex_193717",
+      "finlex_9175348",
       "finlex_2332769",
       "finlex_55551",
       "enwiki_3960",
@@ -4118,8 +6758,10 @@
       "enwiki_3035"
     ],
     "natural": [
+      "finlex_1711438",
       "finlex_832128",
       "finlex_22131",
+      "finlex_38393",
       "enwiki_5195",
       "enwiki_15665"
     ],
@@ -4129,12 +6771,20 @@
     "ndaq": [
       "finlex_12825230",
       "finlex_23550923",
+      "finlex_c_1850965614",
       "finlex_21559",
       "finlex_12057894",
+      "finlex_9175348",
       "finlex_39148522"
+    ],
+    "near": [
+      "finlex_18998781"
     ],
     "nearly": [
       "finlex_145440"
+    ],
+    "negara": [
+      "finlex_545677"
     ],
     "negative": [
       "finlex_7601602"
@@ -4148,15 +6798,26 @@
     "netflix": [
       "finlex_175537"
     ],
+    "network": [
+      "finlex_20563054"
+    ],
     "neutral": [
+      "finlex_1491847",
       "finlex_2727698"
     ],
     "new": [
+      "finlex_885066",
+      "finlex_1171728",
       "finlex_207299",
       "finlex_166826",
+      "finlex_59399",
+      "finlex_30874304",
       "finlex_74384",
       "finlex_21560",
-      "finlex_1213210"
+      "finlex_1213210",
+      "finlex_62304",
+      "finlex_5617513",
+      "finlex_573043"
     ],
     "newmont": [
       "finlex_1100754"
@@ -4168,13 +6829,32 @@
       "finlex_188155"
     ],
     "nickel": [
+      "finlex_24580536",
       "finlex_21274"
     ],
     "nicknamed": [
       "finlex_21560"
     ],
+    "nike": [
+      "finlex_18998781"
+    ],
     "nippon": [
       "finlex_188155"
+    ],
+    "nixon": [
+      "finlex_3606600"
+    ],
+    "nke": [
+      "finlex_18998781"
+    ],
+    "nms": [
+      "finlex_9175348"
+    ],
+    "noc": [
+      "finlex_216886"
+    ],
+    "nok": [
+      "finlex_1256958"
     ],
     "nominal": [
       "enwiki_1094",
@@ -4183,7 +6863,20 @@
     ],
     "non": [
       "finlex_12481308",
+      "finlex_1710990",
       "enwiki_15378"
+    ],
+    "nonfarm": [
+      "finlex_2299695"
+    ],
+    "nordisk": [
+      "finlex_c_4030546902"
+    ],
+    "noregs": [
+      "finlex_1256958"
+    ],
+    "norges": [
+      "finlex_1256958"
     ],
     "normally": [
       "enwiki_9371"
@@ -4192,27 +6885,48 @@
       "enwiki_14130"
     ],
     "north": [
+      "finlex_37665564",
+      "finlex_904",
+      "finlex_23639",
       "finlex_66527",
-      "finlex_29005",
-      "enwiki_904"
+      "finlex_29005"
     ],
     "northeast": [
       "enwiki_14849"
     ],
+    "northrop": [
+      "finlex_216886"
+    ],
+    "norway": [
+      "finlex_1256958"
+    ],
     "not": [
+      "finlex_193717",
       "enwiki_15382"
     ],
     "november": [
       "enwiki_6007",
       "enwiki_15614"
     ],
+    "novo": [
+      "finlex_c_4030546902"
+    ],
+    "now": [
+      "finlex_31830044"
+    ],
+    "ntr": [
+      "finlex_56509"
+    ],
     "number": [
+      "finlex_24580536",
       "finlex_125293",
       "finlex_17561",
       "finlex_21274",
       "finlex_23319",
       "finlex_23324",
+      "finlex_30042",
       "finlex_31743",
+      "finlex_34420",
       "enwiki_8102",
       "enwiki_14971"
     ],
@@ -4225,9 +6939,39 @@
     "nvidia": [
       "finlex_39120"
     ],
+    "nvo": [
+      "finlex_c_4030546902"
+    ],
+    "nynorsk": [
+      "finlex_1256958"
+    ],
     "nyse": [
       "finlex_21560",
       "enwiki_1488"
+    ],
+    "nzd": [
+      "finlex_573043"
+    ],
+    "oaks": [
+      "finlex_932897"
+    ],
+    "oat": [
+      "finlex_749262"
+    ],
+    "obligation": [
+      "finlex_18168380"
+    ],
+    "obligations": [
+      "finlex_18168380"
+    ],
+    "observability": [
+      "finlex_40075229"
+    ],
+    "occ": [
+      "finlex_1184385"
+    ],
+    "occidental": [
+      "finlex_733451"
     ],
     "occurring": [
       "finlex_22131"
@@ -4236,32 +6980,56 @@
       "enwiki_3251",
       "enwiki_9307"
     ],
+    "ocde": [
+      "finlex_33853117"
+    ],
     "october": [
       "enwiki_15614"
+    ],
+    "oecd": [
+      "finlex_33853117"
+    ],
+    "offer": [
+      "finlex_1056980"
+    ],
+    "offers": [
+      "finlex_1168160"
+    ],
+    "office": [
+      "finlex_1184385"
     ],
     "official": [
       "finlex_47059276"
     ],
     "officially": [
-      "finlex_48906"
+      "finlex_48906",
+      "finlex_290527"
     ],
     "often": [
       "finlex_347756",
       "finlex_188155",
       "finlex_668125",
       "finlex_351631",
+      "finlex_1491847",
       "finlex_10819",
       "finlex_588316",
+      "finlex_733451",
       "enwiki_4169"
     ],
     "ohio": [
+      "finlex_633389",
+      "finlex_685222",
+      "finlex_2324724",
       "enwiki_14849"
     ],
     "oil": [
       "finlex_1150532",
       "finlex_284749",
       "finlex_18848197",
+      "finlex_1242478",
       "finlex_166346",
+      "finlex_57561",
+      "finlex_290527",
       "finlex_797304"
     ],
     "ojk": [
@@ -4277,6 +7045,9 @@
       "finlex_33589"
     ],
     "one": [
+      "finlex_6597175",
+      "finlex_1561053",
+      "finlex_1913376",
       "enwiki_5452",
       "enwiki_5578",
       "enwiki_14647",
@@ -4284,6 +7055,7 @@
       "enwiki_3538"
     ],
     "only": [
+      "finlex_24580536",
       "finlex_446056",
       "enwiki_3538"
     ],
@@ -4293,17 +7065,33 @@
     "open": [
       "finlex_593155"
     ],
+    "operated": [
+      "finlex_2480627"
+    ],
     "operates": [
       "finlex_7492859",
       "finlex_446056",
       "finlex_7429730",
-      "finlex_33589"
+      "finlex_33589",
+      "finlex_16597487"
+    ],
+    "operating": [
+      "finlex_7664801",
+      "finlex_32058290",
+      "finlex_840432"
     ],
     "operation": [
+      "finlex_33853117",
       "finlex_166346"
+    ],
+    "operational": [
+      "finlex_1012668"
     ],
     "operative": [
       "finlex_48113"
+    ],
+    "operator": [
+      "finlex_20563054"
     ],
     "opposed": [
       "enwiki_11934"
@@ -4312,6 +7100,7 @@
       "finlex_253568"
     ],
     "options": [
+      "finlex_1533070",
       "enwiki_15368"
     ],
     "oracle": [
@@ -4321,6 +7110,7 @@
       "finlex_22591"
     ],
     "order": [
+      "finlex_c_1850965614",
       "finlex_12057894",
       "finlex_39148522"
     ],
@@ -4332,27 +7122,53 @@
     "ore": [
       "finlex_145352"
     ],
+    "oregon": [
+      "finlex_18998781"
+    ],
     "ores": [
       "finlex_145352"
     ],
+    "organisation": [
+      "finlex_33853117"
+    ],
     "organization": [
-      "finlex_166346"
+      "finlex_32079419",
+      "finlex_166346",
+      "finlex_33873"
     ],
     "organizations": [
       "enwiki_5436"
     ],
+    "organized": [
+      "finlex_4846353"
+    ],
+    "ori": [
+      "finlex_573043"
+    ],
     "oriented": [
       "enwiki_15578"
     ],
+    "original": [
+      "finlex_32058290",
+      "finlex_17555269"
+    ],
     "originally": [
+      "finlex_7664801",
       "enwiki_13945"
+    ],
+    "ornstein": [
+      "finlex_2183186"
     ],
     "output": [
       "enwiki_10712"
     ],
+    "outside": [
+      "finlex_633389"
+    ],
     "over": [
       "finlex_2920691",
       "finlex_175537",
+      "finlex_1561053",
       "enwiki_4810",
       "enwiki_14971"
     ],
@@ -4367,8 +7183,21 @@
       "finlex_11420440",
       "finlex_1101488"
     ],
+    "owns": [
+      "finlex_12207828",
+      "finlex_10377597"
+    ],
     "oxley": [
       "finlex_67031"
+    ],
+    "oxy": [
+      "finlex_733451"
+    ],
+    "pacific": [
+      "finlex_914925"
+    ],
+    "paints": [
+      "finlex_2324724"
     ],
     "pair": [
       "finlex_2727698"
@@ -4382,14 +7211,29 @@
     "palladium": [
       "finlex_23319"
     ],
+    "palm": [
+      "finlex_57561"
+    ],
+    "palmolive": [
+      "finlex_235526"
+    ],
     "panam": [
       "finlex_24849"
     ],
     "panama": [
       "finlex_24849"
     ],
+    "paradox": [
+      "finlex_2911169"
+    ],
+    "parameter": [
+      "finlex_1533070"
+    ],
     "parity": [
       "finlex_64489"
+    ],
+    "park": [
+      "finlex_235526"
     ],
     "part": [
       "enwiki_11516",
@@ -4410,19 +7254,41 @@
     "paste": [
       "enwiki_7089"
     ],
+    "paternoster": [
+      "finlex_197867"
+    ],
+    "patterns": [
+      "finlex_1533070"
+    ],
+    "pay": [
+      "finlex_17686310"
+    ],
     "payment": [
       "finlex_378791",
       "finlex_246920",
       "enwiki_10333"
     ],
     "payments": [
-      "finlex_317064"
+      "finlex_317064",
+      "finlex_18168380"
+    ],
+    "payroll": [
+      "finlex_2299695"
+    ],
+    "payrolls": [
+      "finlex_2299695"
     ],
     "pbc": [
       "finlex_48906"
     ],
     "pboc": [
       "finlex_48906"
+    ],
+    "pce": [
+      "finlex_1168198"
+    ],
+    "pcepi": [
+      "finlex_1168198"
     ],
     "pek": [
       "finlex_166346"
@@ -4463,32 +7329,77 @@
     "persian": [
       "finlex_29005"
     ],
+    "personal": [
+      "finlex_1168198"
+    ],
+    "petrochemical": [
+      "finlex_23639"
+    ],
     "petrodollar": [
       "finlex_1817091"
     ],
+    "petrol": [
+      "finlex_23639"
+    ],
     "petroleum": [
+      "finlex_1242478",
+      "finlex_1209923",
+      "finlex_733451",
       "finlex_166346",
       "finlex_1817091",
       "enwiki_657",
       "enwiki_13294"
     ],
+    "pfe": [
+      "finlex_62304"
+    ],
+    "pfizer": [
+      "finlex_62304"
+    ],
+    "pgr": [
+      "finlex_685222"
+    ],
     "pharmaceutical": [
+      "finlex_37665564",
       "finlex_758905",
-      "finlex_166826"
+      "finlex_166826",
+      "finlex_30874304",
+      "finlex_62304"
+    ],
+    "pharmaceuticals": [
+      "finlex_5617513",
+      "finlex_1913376"
+    ],
+    "pharmacy": [
+      "finlex_10377597"
     ],
     "phase": [
       "enwiki_4620"
+    ],
+    "phillips": [
+      "finlex_153390"
     ],
     "phosphate": [
       "enwiki_3251"
     ],
     "physical": [
+      "finlex_2183186",
       "finlex_3992138",
       "enwiki_4116",
       "enwiki_5382"
     ],
     "places": [
       "enwiki_5391"
+    ],
+    "plants": [
+      "finlex_36806"
+    ],
+    "platform": [
+      "finlex_47443042",
+      "finlex_68695418"
+    ],
+    "platforms": [
+      "finlex_31830044"
     ],
     "platinum": [
       "finlex_2697304",
@@ -4500,11 +7411,24 @@
     "playing": [
       "enwiki_12283"
     ],
+    "plaza": [
+      "finlex_341993"
+    ],
+    "plc": [
+      "finlex_2405",
+      "finlex_322572",
+      "finlex_1922948",
+      "finlex_1012668"
+    ],
     "pld": [
+      "finlex_39111480",
       "finlex_417044"
     ],
     "pltr": [
       "finlex_c_3837004934"
+    ],
+    "pmi": [
+      "finlex_5461800"
     ],
     "poaceae": [
       "enwiki_6700"
@@ -4513,9 +7437,12 @@
       "enwiki_10333"
     ],
     "policy": [
-      "finlex_7235622"
+      "finlex_7235622",
+      "finlex_607593"
     ],
     "political": [
+      "finlex_1196634",
+      "finlex_1307966",
       "enwiki_9317"
     ],
     "pool": [
@@ -4530,20 +7457,49 @@
     "population": [
       "enwiki_9381"
     ],
+    "portage": [
+      "finlex_360041"
+    ],
+    "portfolio": [
+      "finlex_22833742",
+      "finlex_18499106",
+      "finlex_3459630",
+      "finlex_734434",
+      "finlex_948888"
+    ],
+    "portuguese": [
+      "finlex_917127"
+    ],
     "post": [
       "enwiki_12283"
+    ],
+    "pot": [
+      "finlex_56509"
+    ],
+    "potash": [
+      "finlex_56509"
+    ],
+    "potassium": [
+      "finlex_56509"
     ],
     "powell": [
       "finlex_35988632"
     ],
     "power": [
+      "finlex_1711438",
       "finlex_64489"
+    ],
+    "ppi": [
+      "finlex_603304"
     ],
     "ppp": [
       "finlex_64489"
     ],
     "prairie": [
       "finlex_1845551"
+    ],
+    "prathet": [
+      "finlex_749269"
     ],
     "pre": [
       "finlex_2484768",
@@ -4553,6 +7509,9 @@
       "finlex_2697304",
       "finlex_23324"
     ],
+    "predecessor": [
+      "finlex_17555269"
+    ],
     "predetermined": [
       "finlex_7235622"
     ],
@@ -4561,7 +7520,7 @@
       "finlex_832128"
     ],
     "preferred": [
-      "enwiki_904"
+      "finlex_904"
     ],
     "presence": [
       "enwiki_1841"
@@ -4569,25 +7528,52 @@
     "pressurized": [
       "enwiki_7475"
     ],
+    "previously": [
+      "finlex_863660"
+    ],
     "price": [
       "finlex_1150532",
       "finlex_217152",
+      "finlex_700316",
+      "finlex_4438311",
       "finlex_14013014",
-      "finlex_64489"
+      "finlex_1168198",
+      "finlex_603304",
+      "finlex_64489",
+      "finlex_1421793",
+      "finlex_5693885",
+      "finlex_1869136"
     ],
     "prices": [
       "finlex_217152",
-      "finlex_447844"
+      "finlex_63871140",
+      "finlex_447844",
+      "finlex_603304"
+    ],
+    "pricing": [
+      "finlex_163062",
+      "finlex_18499106",
+      "finlex_1533070"
     ],
     "primarily": [
+      "finlex_13724354",
+      "finlex_628925",
+      "finlex_52108",
+      "finlex_2324724",
       "enwiki_4169",
       "enwiki_9317"
     ],
     "primary": [
       "enwiki_14552"
     ],
+    "principal": [
+      "finlex_1945604"
+    ],
     "principles": [
       "enwiki_3671"
+    ],
+    "prior": [
+      "finlex_651269"
     ],
     "priority": [
       "enwiki_8059"
@@ -4600,18 +7586,40 @@
       "enwiki_9351"
     ],
     "process": [
+      "finlex_2183186",
       "finlex_39148522",
+      "finlex_5740025",
       "enwiki_3205",
       "enwiki_9082"
     ],
+    "processed": [
+      "finlex_59399"
+    ],
+    "processing": [
+      "finlex_c_2411804460"
+    ],
+    "procter": [
+      "finlex_19629560"
+    ],
     "produced": [
+      "finlex_608623",
+      "finlex_38393",
       "enwiki_7147"
+    ],
+    "producer": [
+      "finlex_603304",
+      "finlex_306926"
+    ],
+    "producers": [
+      "finlex_63871140"
     ],
     "produces": [
       "finlex_20656228"
     ],
     "product": [
+      "finlex_23639",
       "finlex_12594",
+      "finlex_1242478",
       "enwiki_3698",
       "enwiki_5839",
       "enwiki_5556",
@@ -4621,45 +7629,99 @@
       "finlex_319730",
       "enwiki_14552"
     ],
+    "products": [
+      "finlex_1945604",
+      "finlex_235526",
+      "finlex_2339177",
+      "finlex_2093911"
+    ],
+    "professional": [
+      "finlex_2405",
+      "finlex_8609564"
+    ],
     "profit": [
-      "finlex_2727698"
+      "finlex_2727698",
+      "finlex_1710990"
     ],
     "programmed": [
       "finlex_2484768"
     ],
+    "progressive": [
+      "finlex_685222"
+    ],
+    "prologis": [
+      "finlex_39111480"
+    ],
     "pronounced": [
+      "finlex_917127",
+      "finlex_274294",
       "finlex_417044"
     ],
+    "pronunciation": [
+      "finlex_276773",
+      "finlex_168632"
+    ],
+    "proof": [
+      "finlex_68695418"
+    ],
     "property": [
+      "finlex_1822603",
       "finlex_3481010"
     ],
     "proportions": [
       "enwiki_3292"
+    ],
+    "proposed": [
+      "finlex_607593"
+    ],
+    "proprietary": [
+      "finlex_200825"
     ],
     "prosperous": [
       "enwiki_5452",
       "enwiki_3652"
     ],
     "protection": [
-      "finlex_c_157288638"
+      "finlex_30814208",
+      "finlex_c_157288638",
+      "finlex_1710990"
+    ],
+    "protective": [
+      "finlex_36806"
     ],
     "provides": [
+      "finlex_1227223",
+      "finlex_40075229",
       "finlex_447844",
       "enwiki_1942"
+    ],
+    "providing": [
+      "finlex_40075229"
     ],
     "provisions": [
       "finlex_164397"
     ],
     "public": [
       "finlex_47059276",
+      "finlex_68695418",
       "finlex_1101488",
       "enwiki_15368"
     ],
+    "publicly": [
+      "finlex_225721",
+      "finlex_4504149",
+      "finlex_651269",
+      "finlex_914925"
+    ],
     "published": [
+      "finlex_1291335",
       "finlex_27403620"
     ],
     "pull": [
       "enwiki_9307"
+    ],
+    "pulp": [
+      "finlex_57561"
     ],
     "purchase": [
       "finlex_1213210"
@@ -4668,6 +7730,7 @@
       "finlex_7235622"
     ],
     "purchasing": [
+      "finlex_5461800",
       "finlex_64489"
     ],
     "purported": [
@@ -4684,8 +7747,16 @@
     ],
     "qqq": [
       "finlex_2484768",
+      "finlex_1822603",
       "finlex_21559",
-      "finlex_1137949"
+      "finlex_1137949",
+      "finlex_1869136"
+    ],
+    "quadratic": [
+      "finlex_180855"
+    ],
+    "qual": [
+      "finlex_56143259"
     ],
     "qualcomm": [
       "finlex_256913"
@@ -4698,34 +7769,48 @@
     ],
     "quantstrategiesandmicrostructure": [
       "finlex_2484768",
+      "finlex_1056980",
+      "finlex_22833742",
       "finlex_113515",
+      "finlex_163062",
       "finlex_7601602",
+      "finlex_1822603",
+      "finlex_1491847",
       "finlex_12825230",
       "finlex_8307819",
+      "finlex_56143259",
+      "finlex_18499106",
+      "finlex_c_3355096709",
+      "finlex_203523",
       "finlex_250251",
+      "finlex_10163132",
       "finlex_23550923",
+      "finlex_c_1850965614",
+      "finlex_4438311",
       "finlex_253568",
+      "finlex_3459630",
+      "finlex_180855",
       "finlex_3047554",
-      "finlex_447844",
-      "finlex_14013014",
-      "finlex_2920691",
-      "finlex_12057894",
-      "finlex_2727698",
-      "finlex_934837",
-      "finlex_39148522",
-      "finlex_1137949",
-      "finlex_148633",
-      "enwiki_2634",
-      "enwiki_12257",
-      "enwiki_12316",
-      "enwiki_12283",
-      "enwiki_13299"
+      "finlex_447844"
+    ],
+    "quickbooks": [
+      "finlex_1184796"
     ],
     "quickly": [
-      "enwiki_13681"
+      "finlex_13681"
     ],
     "quoting": [
       "finlex_447844"
+    ],
+    "rahway": [
+      "finlex_30874304"
+    ],
+    "rail": [
+      "finlex_1199246",
+      "finlex_168632"
+    ],
+    "railroad": [
+      "finlex_914925"
     ],
     "rainfed": [
       "enwiki_9381"
@@ -4736,8 +7821,14 @@
     "rand": [
       "enwiki_11516"
     ],
+    "randomly": [
+      "finlex_5740025"
+    ],
     "range": [
       "finlex_6896005"
+    ],
+    "ranked": [
+      "finlex_932897"
     ],
     "rare": [
       "finlex_23319",
@@ -4745,26 +7836,51 @@
       "enwiki_8102"
     ],
     "rate": [
+      "finlex_2899731",
+      "finlex_700316",
       "finlex_768158",
       "finlex_c_2845591296"
     ],
+    "ratings": [
+      "finlex_863660"
+    ],
     "ratio": [
-      "finlex_934837"
+      "finlex_193717",
+      "finlex_3459630",
+      "finlex_934837",
+      "finlex_948888",
+      "finlex_1869136"
+    ],
+    "ration": [
+      "finlex_33853117"
     ],
     "raw": [
       "enwiki_14552"
     ],
+    "raytheon": [
+      "finlex_63554945"
+    ],
     "rba": [
       "finlex_492355"
+    ],
+    "rbi": [
+      "finlex_277069"
+    ],
+    "rbnz": [
+      "finlex_573043"
     ],
     "reactor": [
       "enwiki_7475"
     ],
     "real": [
+      "finlex_12207828",
+      "finlex_2899731",
       "finlex_3481010",
+      "finlex_1199246",
+      "finlex_48847",
+      "finlex_39111480",
       "finlex_417044",
-      "finlex_11420440",
-      "enwiki_13681"
+      "finlex_11420440"
     ],
     "recently": [
       "enwiki_1488"
@@ -4772,8 +7888,14 @@
     "recycling": [
       "finlex_1817091"
     ],
+    "reddish": [
+      "finlex_57561"
+    ],
     "redmond": [
       "finlex_19001"
+    ],
+    "redwood": [
+      "finlex_2420169"
     ],
     "ree": [
       "finlex_145440"
@@ -4784,17 +7906,43 @@
     "refer": [
       "finlex_47059276"
     ],
+    "reference": [
+      "finlex_733451"
+    ],
     "referred": [
+      "finlex_12207828",
+      "finlex_1929321",
+      "finlex_1168198",
       "enwiki_3960"
     ],
     "refers": [
+      "finlex_1242478",
       "enwiki_15382"
     ],
+    "refining": [
+      "finlex_1209923"
+    ],
+    "reflected": [
+      "finlex_48847"
+    ],
     "reform": [
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_26200645"
+    ],
+    "refusal": [
+      "finlex_17686310"
+    ],
+    "reg": [
+      "finlex_9175348"
+    ],
+    "regeneron": [
+      "finlex_5617513"
     ],
     "region": [
       "enwiki_10883"
+    ],
+    "regn": [
+      "finlex_5617513"
     ],
     "regular": [
       "enwiki_1942"
@@ -4802,15 +7950,28 @@
     "regularly": [
       "finlex_447844"
     ],
+    "regulates": [
+      "finlex_33873"
+    ],
     "regulation": [
+      "finlex_9175348",
+      "finlex_c_535820986",
       "enwiki_9351"
     ],
+    "regulations": [
+      "finlex_1291335"
+    ],
     "regulatory": [
+      "finlex_27734710",
       "finlex_12481308",
-      "finlex_287797"
+      "finlex_287797",
+      "finlex_439958"
     ],
     "reit": [
       "finlex_417044"
+    ],
+    "related": [
+      "finlex_4841974"
     ],
     "relations": [
       "enwiki_3538",
@@ -4822,8 +7983,13 @@
       "enwiki_6007"
     ],
     "relationship": [
+      "finlex_1822603",
+      "finlex_153390",
       "finlex_2420207",
       "finlex_547742"
+    ],
+    "relative": [
+      "finlex_700316"
     ],
     "relatively": [
       "enwiki_3760"
@@ -4841,7 +8007,11 @@
     "repo": [
       "finlex_517416"
     ],
+    "representation": [
+      "finlex_153390"
+    ],
     "republic": [
+      "finlex_277069",
       "enwiki_5483",
       "enwiki_11934",
       "enwiki_12137"
@@ -4852,12 +8022,21 @@
     "repurchase": [
       "finlex_517416"
     ],
+    "research": [
+      "finlex_4841974",
+      "finlex_9814285"
+    ],
     "reserve": [
       "finlex_392350",
       "finlex_593155",
       "finlex_10819",
       "finlex_492355",
+      "finlex_277069",
+      "finlex_573043",
       "enwiki_5666"
+    ],
+    "reserves": [
+      "finlex_178771"
     ],
     "resolution": [
       "enwiki_9082"
@@ -4865,15 +8044,31 @@
     "resolving": [
       "enwiki_9082"
     ],
+    "resources": [
+      "finlex_4846353"
+    ],
+    "responsible": [
+      "finlex_1256958"
+    ],
+    "restaurant": [
+      "finlex_2480627"
+    ],
+    "reston": [
+      "finlex_52108"
+    ],
     "result": [
       "enwiki_15382"
     ],
     "retail": [
       "finlex_90451",
+      "finlex_10377597",
+      "finlex_18581242",
       "finlex_33589"
     ],
     "return": [
-      "finlex_7601602"
+      "finlex_7601602",
+      "finlex_3459630",
+      "finlex_948888"
     ],
     "returns": [
       "finlex_2920691"
@@ -4890,26 +8085,49 @@
     "rica": [
       "enwiki_5556"
     ],
+    "rich": [
+      "finlex_1171728"
+    ],
     "richly": [
       "enwiki_12181"
     ],
+    "rights": [
+      "finlex_28897"
+    ],
+    "riksbank": [
+      "finlex_18932345"
+    ],
+    "riksdag": [
+      "finlex_18932345"
+    ],
     "rio": [
-      "finlex_145352"
+      "finlex_145352",
+      "finlex_c_3003784773"
     ],
     "risk": [
+      "finlex_2405",
       "finlex_2152506",
+      "finlex_316732",
       "finlex_8307819",
       "finlex_3047554",
+      "finlex_948888",
       "finlex_148633"
     ],
     "roasted": [
       "finlex_604727",
       "enwiki_7089"
     ],
+    "roastery": [
+      "finlex_178771"
+    ],
     "robert": [
       "enwiki_4924"
     ],
+    "roberts": [
+      "finlex_435598"
+    ],
     "rock": [
+      "finlex_5987",
       "enwiki_3760"
     ],
     "rockets": [
@@ -4927,6 +8145,9 @@
     "rome": [
       "enwiki_2634"
     ],
+    "room": [
+      "finlex_34420"
+    ],
     "rotorcraft": [
       "finlex_18933266"
     ],
@@ -4936,11 +8157,36 @@
     "routing": [
       "finlex_39148522"
     ],
+    "rse": [
+      "finlex_1227223"
+    ],
+    "rtgs": [
+      "finlex_749269"
+    ],
+    "rttemberg": [
+      "finlex_276773"
+    ],
+    "rtx": [
+      "finlex_63554945"
+    ],
+    "rubber": [
+      "finlex_38393"
+    ],
+    "rule": [
+      "finlex_607593",
+      "finlex_26200645"
+    ],
     "rules": [
       "finlex_395888"
     ],
+    "run": [
+      "finlex_1822603"
+    ],
     "rural": [
       "enwiki_12181"
+    ],
+    "russia": [
+      "finlex_32079419"
     ],
     "russian": [
       "enwiki_4913"
@@ -4958,12 +8204,20 @@
     "salesforce": [
       "finlex_2420207"
     ],
+    "salts": [
+      "finlex_56509"
+    ],
     "same": [
       "enwiki_5663"
     ],
+    "samsung": [
+      "finlex_46445426"
+    ],
     "san": [
+      "finlex_39111480",
       "finlex_256913",
       "finlex_2420207",
+      "finlex_47443042",
       "finlex_246920"
     ],
     "sanctions": [
@@ -4973,32 +8227,72 @@
       "finlex_14617",
       "finlex_39120"
     ],
+    "sap": [
+      "finlex_276773"
+    ],
+    "sar": [
+      "finlex_2474012"
+    ],
     "sarbanes": [
       "finlex_67031"
     ],
     "satellites": [
       "finlex_18933266"
     ],
+    "saudi": [
+      "finlex_290527",
+      "finlex_2474012"
+    ],
+    "sbux": [
+      "finlex_178771"
+    ],
+    "scale": [
+      "finlex_40075229"
+    ],
     "scholes": [
       "finlex_113515"
+    ],
+    "schw": [
+      "finlex_1168160"
+    ],
+    "schwab": [
+      "finlex_1168160"
     ],
     "schweizerische": [
       "finlex_2332769"
     ],
     "science": [
+      "finlex_9814285",
       "enwiki_12283"
+    ],
+    "scientific": [
+      "finlex_1313984",
+      "finlex_9814285"
     ],
     "sdr": [
       "finlex_15251"
     ],
+    "sdrs": [
+      "finlex_28897"
+    ],
     "sea": [
       "finlex_29323"
     ],
+    "seattle": [
+      "finlex_178771"
+    ],
+    "sebi": [
+      "finlex_439958"
+    ],
     "sec": [
+      "finlex_46445426",
       "finlex_c_3450798330"
     ],
     "second": [
       "finlex_284749"
+    ],
+    "section": [
+      "finlex_26200645"
     ],
     "sector": [
       "enwiki_3671",
@@ -5009,51 +8303,107 @@
       "finlex_c_2845591296"
     ],
     "securities": [
+      "finlex_1227223",
+      "finlex_2099456",
+      "finlex_3854196",
+      "finlex_30554781",
+      "finlex_56143259",
       "finlex_2920691",
+      "finlex_439958",
+      "finlex_1710990",
       "finlex_c_3450798330",
       "finlex_469008",
       "enwiki_15368"
     ],
+    "securitization": [
+      "finlex_18168380"
+    ],
     "security": [
+      "finlex_2099456",
+      "finlex_2093911",
+      "finlex_3459630",
+      "finlex_1194185",
       "finlex_469008"
     ],
     "sedimentary": [
+      "finlex_5987",
       "enwiki_3760"
     ],
     "seed": [
       "finlex_54229"
     ],
+    "seeds": [
+      "finlex_36806"
+    ],
+    "sehk": [
+      "finlex_378691"
+    ],
+    "sek": [
+      "finlex_18932345"
+    ],
+    "sell": [
+      "finlex_1056980"
+    ],
+    "sells": [
+      "finlex_2093911"
+    ],
     "semiconductor": [
       "finlex_6896005",
+      "finlex_4504149",
+      "finlex_47768",
       "finlex_463574"
     ],
     "separate": [
       "enwiki_3538"
     ],
     "september": [
-      "finlex_774697"
+      "finlex_774697",
+      "finlex_341993"
     ],
     "sequence": [
       "finlex_3047554"
     ],
     "series": [
+      "finlex_3606600",
       "enwiki_8102"
     ],
     "served": [
       "finlex_161947",
       "finlex_627769"
     ],
+    "servers": [
+      "finlex_40075229"
+    ],
+    "serves": [
+      "finlex_435598",
+      "finlex_16597487"
+    ],
     "service": [
+      "finlex_40075229",
       "finlex_175537",
       "enwiki_1942"
     ],
+    "servicenow": [
+      "finlex_31830044"
+    ],
     "services": [
+      "finlex_326512",
+      "finlex_2405",
+      "finlex_1168160",
       "finlex_207299",
+      "finlex_287792",
+      "finlex_77543",
       "finlex_335244",
       "finlex_c_2501117671",
       "finlex_7429730",
+      "finlex_1184796",
+      "finlex_4841974",
+      "finlex_8609564",
       "finlex_378791",
+      "finlex_863660",
+      "finlex_25866628",
       "finlex_246920",
+      "finlex_16597487",
       "enwiki_6639",
       "enwiki_15665",
       "enwiki_10166",
@@ -5064,6 +8414,7 @@
       "finlex_547742"
     ],
     "settlement": [
+      "finlex_1227223",
       "enwiki_2070",
       "enwiki_3035",
       "enwiki_5391",
@@ -5075,18 +8426,45 @@
       "finlex_38055",
       "enwiki_15123"
     ],
+    "seven": [
+      "finlex_1196634"
+    ],
+    "severe": [
+      "finlex_19283335"
+    ],
     "sgd": [
       "finlex_287797",
       "finlex_59570"
     ],
+    "sgx": [
+      "finlex_840432"
+    ],
+    "sha": [
+      "finlex_30984"
+    ],
     "shalom": [
       "finlex_1838387"
+    ],
+    "shareholder": [
+      "finlex_20563054"
     ],
     "sharpe": [
       "finlex_934837"
     ],
     "sheffield": [
       "enwiki_2729"
+    ],
+    "sherwin": [
+      "finlex_2324724"
+    ],
+    "shipping": [
+      "finlex_3784265"
+    ],
+    "sho": [
+      "finlex_c_535820986"
+    ],
+    "shock": [
+      "finlex_3606600"
     ],
     "short": [
       "finlex_4017931",
@@ -5098,18 +8476,32 @@
       "finlex_10819"
     ],
     "shortfall": [
-      "finlex_8307819"
+      "finlex_8307819",
+      "finlex_4438311"
+    ],
+    "should": [
+      "finlex_6597175"
     ],
     "shows": [
       "finlex_547742"
     ],
+    "shw": [
+      "finlex_2324724"
+    ],
     "shy": [
       "finlex_469008"
+    ],
+    "sie": [
+      "finlex_168632"
+    ],
+    "siemens": [
+      "finlex_168632"
     ],
     "sign": [
       "finlex_28249265"
     ],
     "signed": [
+      "finlex_341993",
       "enwiki_3035"
     ],
     "silver": [
@@ -5127,14 +8519,26 @@
     "similar": [
       "enwiki_10712"
     ],
+    "simple": [
+      "finlex_27712"
+    ],
     "simply": [
-      "finlex_10819"
+      "finlex_10819",
+      "finlex_18932345",
+      "finlex_25866628"
     ],
     "since": [
       "finlex_378791"
     ],
     "singapore": [
-      "finlex_287797"
+      "finlex_287797",
+      "finlex_840432"
+    ],
+    "singaporean": [
+      "finlex_287792"
+    ],
+    "sipc": [
+      "finlex_1710990"
     ],
     "situated": [
       "enwiki_1488"
@@ -5148,6 +8552,18 @@
     "sizing": [
       "finlex_3047554"
     ],
+    "slb": [
+      "finlex_c_3098898677"
+    ],
+    "slightly": [
+      "finlex_34420"
+    ],
+    "slippage": [
+      "finlex_1421793"
+    ],
+    "slowdown": [
+      "finlex_700316"
+    ],
     "slv": [
       "finlex_3992138"
     ],
@@ -5158,8 +8574,23 @@
     "smelted": [
       "enwiki_7446"
     ],
+    "smile": [
+      "finlex_1533070"
+    ],
+    "smiles": [
+      "finlex_1533070"
+    ],
     "snb": [
       "finlex_2332769"
+    ],
+    "snow": [
+      "finlex_47443042"
+    ],
+    "snowflake": [
+      "finlex_47443042"
+    ],
+    "snps": [
+      "finlex_424893"
     ],
     "social": [
       "enwiki_11930",
@@ -5172,33 +8603,56 @@
       "enwiki_3251"
     ],
     "sofr": [
+      "finlex_628925",
       "finlex_768158",
       "finlex_517416",
       "finlex_c_2845591296"
     ],
     "soft": [
-      "finlex_125293"
+      "finlex_125293",
+      "finlex_36806"
     ],
     "software": [
       "finlex_1955",
-      "finlex_2420207"
+      "finlex_1184796",
+      "finlex_2420207",
+      "finlex_276773",
+      "finlex_31830044"
+    ],
+    "sol": [
+      "finlex_68695418"
+    ],
+    "solana": [
+      "finlex_68695418"
     ],
     "solid": [
       "enwiki_7089"
     ],
+    "soluble": [
+      "finlex_27712"
+    ],
     "sometimes": [
-      "finlex_832128"
+      "finlex_832128",
+      "finlex_2911169"
     ],
     "son": [
       "finlex_18848197"
     ],
+    "sony": [
+      "finlex_26989"
+    ],
     "sor": [
       "finlex_39148522"
+    ],
+    "sortino": [
+      "finlex_948888"
     ],
     "source": [
       "enwiki_3760"
     ],
     "south": [
+      "finlex_1138173",
+      "finlex_46445426",
       "finlex_29005",
       "enwiki_5637",
       "enwiki_11516"
@@ -5206,7 +8660,12 @@
     "southeast": [
       "enwiki_5578"
     ],
+    "southern": [
+      "finlex_198072"
+    ],
     "sovereign": [
+      "finlex_2206608",
+      "finlex_17686310",
       "finlex_11420440"
     ],
     "soviet": [
@@ -5230,8 +8689,20 @@
     "spanish": [
       "finlex_24849"
     ],
+    "speaking": [
+      "finlex_23639"
+    ],
+    "special": [
+      "finlex_28897"
+    ],
+    "specialises": [
+      "finlex_3854196"
+    ],
     "specialized": [
       "finlex_15251"
+    ],
+    "specializes": [
+      "finlex_858708"
     ],
     "specializing": [
       "finlex_284749"
@@ -5245,38 +8716,89 @@
     "specified": [
       "enwiki_4913"
     ],
+    "speculate": [
+      "finlex_63871140",
+      "finlex_1561053"
+    ],
     "spending": [
       "finlex_1817091"
+    ],
+    "spgi": [
+      "finlex_651269"
+    ],
+    "spiral": [
+      "finlex_62304"
+    ],
+    "spread": [
+      "finlex_1056980"
     ],
     "spring": [
       "finlex_18848197"
     ],
     "spx": [
+      "finlex_c_881058735",
       "finlex_161947",
       "finlex_113515",
+      "finlex_193717",
+      "finlex_203523",
+      "finlex_19283335",
       "finlex_250251",
       "finlex_12594",
+      "finlex_10163132",
       "finlex_4017931",
+      "finlex_2299695",
       "finlex_67031",
       "finlex_11420440",
-      "finlex_55551"
+      "finlex_5740025",
+      "finlex_55551",
+      "finlex_1533070"
     ],
     "spy": [
       "finlex_2484768",
+      "finlex_1056980",
+      "finlex_22833742",
+      "finlex_163062",
+      "finlex_1822603",
+      "finlex_928121",
       "finlex_8307819",
+      "finlex_4438311",
+      "finlex_3459630",
+      "finlex_180855",
       "finlex_3047554",
+      "finlex_c_1665620415",
       "finlex_14013014",
+      "finlex_734434",
       "finlex_21560",
+      "finlex_2183186",
       "finlex_2727698",
+      "finlex_5461800",
+      "finlex_c_535820986",
       "finlex_934837",
+      "finlex_1421793",
+      "finlex_948888",
       "finlex_1137949",
-      "finlex_148633"
+      "finlex_5693885"
     ],
     "sqm": [
       "finlex_17561"
     ],
+    "square": [
+      "finlex_197867"
+    ],
     "ssr": [
       "enwiki_3538"
+    ],
+    "stability": [
+      "finlex_22263201"
+    ],
+    "stagflation": [
+      "finlex_26818"
+    ],
+    "stagnant": [
+      "finlex_26818"
+    ],
+    "stake": [
+      "finlex_68695418"
     ],
     "standard": [
       "finlex_37412"
@@ -5284,8 +8806,15 @@
     "stanley": [
       "finlex_74384"
     ],
+    "stannum": [
+      "finlex_30042"
+    ],
     "staple": [
+      "finlex_36806",
       "finlex_36858"
+    ],
+    "starbucks": [
+      "finlex_178771"
     ],
     "stat": [
       "finlex_1137949"
@@ -5294,17 +8823,23 @@
       "finlex_1137949"
     ],
     "state": [
+      "finlex_290527",
+      "finlex_17686310",
       "finlex_11420440",
       "finlex_1101488",
       "enwiki_4116",
       "enwiki_5666",
       "enwiki_14849"
     ],
+    "statement": [
+      "finlex_1277018"
+    ],
     "states": [
       "finlex_411315",
       "finlex_164394",
       "finlex_164397",
       "finlex_67031",
+      "finlex_198072",
       "finlex_469008",
       "enwiki_9317",
       "enwiki_12137",
@@ -5312,11 +8847,19 @@
       "enwiki_14849"
     ],
     "statistical": [
+      "finlex_1822603",
       "finlex_217152",
       "finlex_1137949"
     ],
+    "statistics": [
+      "finlex_180855",
+      "finlex_5740025"
+    ],
     "steagall": [
       "finlex_164397"
+    ],
+    "steven": [
+      "finlex_10163132"
     ],
     "sticky": [
       "enwiki_657"
@@ -5324,10 +8867,20 @@
     "stimulating": [
       "finlex_604727"
     ],
+    "stochastic": [
+      "finlex_203523",
+      "finlex_2183186",
+      "finlex_5740025"
+    ],
     "stock": [
+      "finlex_1171728",
+      "finlex_378691",
       "finlex_3879756",
+      "finlex_197867",
       "finlex_21559",
       "finlex_21560",
+      "finlex_1421793",
+      "finlex_191354",
       "enwiki_9021",
       "enwiki_15368",
       "enwiki_1488"
@@ -5342,6 +8895,9 @@
       "finlex_17561",
       "enwiki_2729"
     ],
+    "store": [
+      "finlex_18581242"
+    ],
     "stout": [
       "finlex_20656228"
     ],
@@ -5350,25 +8906,37 @@
       "finlex_59570"
     ],
     "strategy": [
+      "finlex_1491847",
       "finlex_3047554",
-      "finlex_2727698"
+      "finlex_2727698",
+      "finlex_948888",
+      "finlex_6597175"
     ],
     "streaming": [
       "finlex_175537"
     ],
     "street": [
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_26200645"
     ],
     "stretch": [
       "finlex_59570"
+    ],
+    "stryker": [
+      "finlex_360041"
     ],
     "stylised": [
       "finlex_463574"
     ],
     "stylized": [
+      "finlex_37665564",
       "finlex_700143",
+      "finlex_11678999",
       "finlex_207299",
-      "finlex_378791"
+      "finlex_378791",
+      "finlex_37231747",
+      "finlex_46445426",
+      "finlex_25866628"
     ],
     "subscription": [
       "finlex_175537"
@@ -5383,14 +8951,41 @@
     "suez": [
       "finlex_29323"
     ],
+    "sugar": [
+      "finlex_27712"
+    ],
+    "sugarcane": [
+      "finlex_608623"
+    ],
+    "sugars": [
+      "finlex_608623",
+      "finlex_27712"
+    ],
+    "sunnyvale": [
+      "finlex_2093911",
+      "finlex_424893"
+    ],
     "supercenters": [
       "finlex_33589"
     ],
     "supervision": [
+      "finlex_1291335",
       "finlex_27403620"
     ],
+    "supervisory": [
+      "finlex_10034181"
+    ],
+    "supplementary": [
+      "finlex_28897"
+    ],
     "supplier": [
-      "finlex_6896005"
+      "finlex_6896005",
+      "finlex_633389",
+      "finlex_4841974",
+      "finlex_1922948"
+    ],
+    "supplies": [
+      "finlex_31830044"
     ],
     "supply": [
       "enwiki_9307"
@@ -5402,6 +8997,19 @@
     "suwais": [
       "finlex_29323"
     ],
+    "sveriges": [
+      "finlex_18932345"
+    ],
+    "swap": [
+      "finlex_316732",
+      "finlex_1561053"
+    ],
+    "sweden": [
+      "finlex_18932345"
+    ],
+    "sweet": [
+      "finlex_27712"
+    ],
     "swf": [
       "finlex_11420440"
     ],
@@ -5410,16 +9018,28 @@
       "enwiki_15614"
     ],
     "swiss": [
-      "finlex_2332769"
+      "finlex_1171728",
+      "finlex_2332769",
+      "finlex_25866628"
+    ],
+    "syk": [
+      "finlex_360041"
     ],
     "symbol": [
+      "finlex_24580536",
       "finlex_125293",
       "finlex_17561",
       "finlex_21274",
+      "finlex_733451",
       "finlex_23319",
       "finlex_23324",
+      "finlex_30042",
       "finlex_31743",
+      "finlex_34420",
       "enwiki_8102"
+    ],
+    "synopsys": [
+      "finlex_424893"
     ],
     "system": [
       "finlex_395888",
@@ -5431,12 +9051,15 @@
       "finlex_37412",
       "finlex_23550923",
       "finlex_2920691",
+      "finlex_9175348",
       "enwiki_11516",
       "enwiki_12257"
     ],
     "systems": [
       "finlex_1955",
-      "finlex_51746"
+      "finlex_11678999",
+      "finlex_51746",
+      "finlex_216886"
     ],
     "tacticus": [
       "enwiki_2634"
@@ -5453,52 +9076,94 @@
     "tall": [
       "finlex_20656228"
     ],
+    "target": [
+      "finlex_18581242"
+    ],
+    "targeting": [
+      "finlex_607593"
+    ],
+    "targets": [
+      "finlex_56143259"
+    ],
     "tariff": [
       "finlex_55551"
+    ],
+    "tasting": [
+      "finlex_27712"
     ],
     "tax": [
       "finlex_55551"
     ],
+    "taylor": [
+      "finlex_607593"
+    ],
     "tbk": [
+      "finlex_1929321",
       "finlex_5101660",
       "finlex_700143",
       "finlex_4474850",
       "finlex_1101488"
     ],
+    "tea": [
+      "finlex_573043"
+    ],
     "technologies": [
       "finlex_166826",
-      "finlex_c_3837004934"
+      "finlex_c_3837004934",
+      "finlex_63554945",
+      "finlex_360041"
     ],
     "technology": [
       "finlex_47489893",
       "finlex_856",
+      "finlex_11678999",
       "finlex_51746",
+      "finlex_52108",
+      "finlex_40379651",
       "finlex_14617",
+      "finlex_1184796",
+      "finlex_4504149",
       "finlex_19001",
       "finlex_39120",
       "finlex_22591",
       "finlex_256913"
     ],
+    "teck": [
+      "finlex_34420"
+    ],
     "telecommunication": [
       "finlex_48113"
     ],
     "telecommunications": [
+      "finlex_17555269",
+      "finlex_303749",
       "finlex_1101488"
+    ],
+    "telegraph": [
+      "finlex_17555269"
     ],
     "telekomunikasi": [
       "finlex_1101488"
+    ],
+    "telephone": [
+      "finlex_17555269"
     ],
     "telkom": [
       "finlex_1101488"
     ],
     "temperature": [
+      "finlex_34420",
       "enwiki_8540"
+    ],
+    "ten": [
+      "finlex_32079419"
     ],
     "tend": [
       "finlex_14013014"
     ],
     "term": [
       "finlex_1150532",
+      "finlex_628925",
       "finlex_4017931",
       "finlex_14013014",
       "finlex_517416",
@@ -5523,18 +9188,43 @@
     ],
     "texas": [
       "finlex_22591",
+      "finlex_47768",
       "finlex_797304",
       "enwiki_10166"
     ],
     "tez": [
       "finlex_5533631"
     ],
+    "tgt": [
+      "finlex_18581242"
+    ],
+    "thai": [
+      "finlex_749269"
+    ],
+    "thailand": [
+      "finlex_749269"
+    ],
+    "thanakhan": [
+      "finlex_749269"
+    ],
+    "thb": [
+      "finlex_262233",
+      "finlex_749269"
+    ],
     "theobroma": [
       "finlex_54229"
     ],
+    "theoretically": [
+      "finlex_163062"
+    ],
     "theory": [
+      "finlex_180855",
+      "finlex_734434",
       "enwiki_4116",
       "enwiki_5382"
+    ],
+    "thermo": [
+      "finlex_9814285"
     ],
     "third": [
       "enwiki_14702",
@@ -5546,30 +9236,69 @@
     "though": [
       "enwiki_5556"
     ],
+    "thousand": [
+      "finlex_932897"
+    ],
     "three": [
-      "finlex_1150532"
+      "finlex_1150532",
+      "finlex_18499106"
     ],
     "throughout": [
       "enwiki_15123"
     ],
+    "ticker": [
+      "finlex_733451"
+    ],
+    "timber": [
+      "finlex_59399"
+    ],
     "time": [
+      "finlex_203523",
+      "finlex_5693885",
       "finlex_547742"
     ],
     "tin": [
+      "finlex_30042",
       "enwiki_4169"
     ],
+    "tins": [
+      "finlex_30042"
+    ],
+    "tinto": [
+      "finlex_c_3003784773"
+    ],
     "tip": [
-      "finlex_217152"
+      "finlex_217152",
+      "finlex_26818"
     ],
     "tlkm": [
       "finlex_1101488"
     ],
     "tlt": [
+      "finlex_48847",
+      "finlex_700316",
+      "finlex_c_3355096709",
       "finlex_469008",
       "finlex_547742"
     ],
+    "tmo": [
+      "finlex_9814285"
+    ],
+    "tmus": [
+      "finlex_20563054"
+    ],
+    "tokyo": [
+      "finlex_26989",
+      "finlex_191354"
+    ],
     "top": [
       "finlex_175537"
+    ],
+    "torihikijo": [
+      "finlex_191354"
+    ],
+    "tosho": [
+      "finlex_191354"
     ],
     "total": [
       "finlex_12594",
@@ -5579,18 +9308,32 @@
     "tourism": [
       "enwiki_1841"
     ],
+    "tower": [
+      "finlex_12207828"
+    ],
     "town": [
       "enwiki_13945"
+    ],
+    "toyota": [
+      "finlex_30984"
     ],
     "trade": [
       "finlex_7601602",
       "finlex_2727698",
+      "finlex_33873",
       "enwiki_4810",
       "enwiki_10883",
       "enwiki_15382"
     ],
     "traded": [
-      "finlex_3992138"
+      "finlex_225721",
+      "finlex_4504149",
+      "finlex_651269",
+      "finlex_3992138",
+      "finlex_914925"
+    ],
+    "tradeoff": [
+      "finlex_153390"
     ],
     "traders": [
       "finlex_2727698"
@@ -5600,8 +9343,10 @@
       "finlex_c_1966872250",
       "finlex_12825230",
       "finlex_23550923",
+      "finlex_8609564",
       "finlex_12057894",
       "finlex_2727698",
+      "finlex_6597175",
       "enwiki_15368"
     ],
     "traditionally": [
@@ -5618,9 +9363,19 @@
       "enwiki_15382"
     ],
     "transfers": [
+      "finlex_316732",
       "enwiki_10333"
     ],
+    "transparent": [
+      "finlex_23639"
+    ],
+    "transport": [
+      "finlex_168632"
+    ],
     "transportation": [
+      "finlex_1199246",
+      "finlex_77543",
+      "finlex_1209923",
       "enwiki_1942"
     ],
     "treasuries": [
@@ -5635,10 +9390,25 @@
     "tree": [
       "finlex_54229"
     ],
+    "trend": [
+      "finlex_6597175"
+    ],
+    "triffin": [
+      "finlex_2911169"
+    ],
+    "trilemma": [
+      "finlex_1307966"
+    ],
+    "trinity": [
+      "finlex_1307966"
+    ],
     "triticum": [
       "finlex_36858"
     ],
     "trust": [
+      "finlex_12207828",
+      "finlex_928121",
+      "finlex_39111480",
       "finlex_417044"
     ],
     "tsla": [
@@ -5650,22 +9420,47 @@
     "tsmc": [
       "finlex_463574"
     ],
+    "turbotax": [
+      "finlex_1184796"
+    ],
+    "twap": [
+      "finlex_5693885"
+    ],
+    "twdc": [
+      "finlex_37398"
+    ],
     "two": [
+      "finlex_2405",
       "enwiki_5663",
       "enwiki_3538"
     ],
+    "txn": [
+      "finlex_47768"
+    ],
     "type": [
+      "finlex_2099456",
       "finlex_23550923",
+      "finlex_63871140",
+      "finlex_1194185",
       "enwiki_7147",
       "enwiki_9308",
       "enwiki_10333"
     ],
     "typically": [
-      "finlex_22131",
-      "enwiki_13681"
+      "finlex_13681",
+      "finlex_22131"
+    ],
+    "ubs": [
+      "finlex_25866628"
+    ],
+    "uhlenbeck": [
+      "finlex_2183186"
     ],
     "underlying": [
       "finlex_253568"
+    ],
+    "unemployment": [
+      "finlex_153390"
     ],
     "ung": [
       "finlex_22131"
@@ -5674,17 +9469,26 @@
       "finlex_1845551"
     ],
     "union": [
+      "finlex_30554781",
+      "finlex_2206608",
+      "finlex_914925",
       "enwiki_9317"
     ],
     "unit": [
+      "finlex_48847",
       "finlex_37412"
     ],
     "united": [
       "finlex_4484",
+      "finlex_9513775",
       "finlex_164394",
+      "finlex_27734710",
       "finlex_164397",
       "finlex_223968",
       "finlex_67031",
+      "finlex_198072",
+      "finlex_360041",
+      "finlex_47768",
       "finlex_469008",
       "finlex_246920",
       "enwiki_5602",
@@ -5697,13 +9501,17 @@
       "finlex_1845551"
     ],
     "universal": [
-      "finlex_5101660"
+      "finlex_5101660",
+      "finlex_322572"
     ],
     "universe": [
       "enwiki_4116"
     ],
     "unofficially": [
       "finlex_48906"
+    ],
+    "unp": [
+      "finlex_914925"
     ],
     "unreactive": [
       "finlex_23324"
@@ -5725,25 +9533,37 @@
       "enwiki_7475"
     ],
     "usd": [
+      "finlex_262233",
       "finlex_3230405",
       "finlex_4484",
+      "finlex_749262",
       "finlex_188155",
+      "finlex_1138173",
+      "finlex_749269",
       "finlex_28249265",
+      "finlex_32079419",
       "finlex_7601602",
+      "finlex_917127",
+      "finlex_545677",
+      "finlex_9513775",
+      "finlex_1227223",
+      "finlex_274294",
       "finlex_41754003",
+      "finlex_3854196",
       "finlex_9474",
+      "finlex_c_3550963250",
+      "finlex_27734710",
+      "finlex_1196634",
       "finlex_2697304",
-      "finlex_287797",
-      "finlex_48906",
-      "finlex_492355",
-      "finlex_3992138",
-      "finlex_59570",
-      "finlex_48113",
-      "finlex_2332769"
+      "finlex_19283335",
+      "finlex_476255"
     ],
     "use": [
       "enwiki_7446",
       "enwiki_14412"
+    ],
+    "uses": [
+      "finlex_68695418"
     ],
     "using": [
       "finlex_2484768"
@@ -5757,7 +9577,15 @@
       "finlex_517416"
     ],
     "ust10y": [
-      "finlex_10819"
+      "finlex_48847",
+      "finlex_10819",
+      "finlex_193717",
+      "finlex_c_3355096709",
+      "finlex_1194185",
+      "finlex_2299695"
+    ],
+    "ust2y": [
+      "finlex_607593"
     ],
     "ust2y10y": [
       "finlex_4017931",
@@ -5766,18 +9594,27 @@
     "usually": [
       "finlex_145352"
     ],
+    "utility": [
+      "finlex_198072"
+    ],
     "vale": [
       "finlex_145352",
       "finlex_21274"
     ],
+    "valero": [
+      "finlex_306926"
+    ],
+    "valuation": [
+      "finlex_2899731"
+    ],
     "value": [
+      "finlex_48847",
       "finlex_12594",
       "finlex_253568",
       "finlex_148633",
       "enwiki_4810",
       "enwiki_5663",
-      "enwiki_12257",
-      "enwiki_13681"
+      "enwiki_12257"
     ],
     "var": [
       "finlex_148633"
@@ -5785,8 +9622,19 @@
     "variability": [
       "finlex_934837"
     ],
+    "variance": [
+      "finlex_734434",
+      "finlex_5740025",
+      "finlex_1561053"
+    ],
     "varied": [
       "enwiki_3292"
+    ],
+    "vegetable": [
+      "finlex_57561"
+    ],
+    "veloppement": [
+      "finlex_33853117"
     ],
     "venezuela": [
       "enwiki_12137"
@@ -5797,8 +9645,11 @@
     "verlamion": [
       "enwiki_13945"
     ],
+    "vertex": [
+      "finlex_1913376"
+    ],
     "very": [
-      "enwiki_13681"
+      "finlex_13681"
     ],
     "vid": [
       "finlex_39120"
@@ -5815,12 +9666,19 @@
     "virgin": [
       "enwiki_3652"
     ],
+    "virginia": [
+      "finlex_52108"
+    ],
     "virt": [
+      "finlex_1056980",
       "finlex_23550923",
       "finlex_447844"
     ],
     "visa": [
       "finlex_246920"
+    ],
+    "viscosity": [
+      "finlex_1242478"
     ],
     "viscous": [
       "enwiki_657"
@@ -5829,11 +9687,27 @@
       "enwiki_11516"
     ],
     "vix": [
+      "finlex_c_881058735",
       "finlex_113515",
       "finlex_250251",
-      "finlex_253568"
+      "finlex_10163132",
+      "finlex_253568",
+      "finlex_c_1665620415",
+      "finlex_2183186",
+      "finlex_5740025",
+      "finlex_1561053",
+      "finlex_1533070"
+    ],
+    "vlo": [
+      "finlex_306926"
+    ],
+    "vlue": [
+      "finlex_56143259",
+      "finlex_18499106"
     ],
     "vnq": [
+      "finlex_2899731",
+      "finlex_2099456",
       "finlex_3481010",
       "finlex_417044"
     ],
@@ -5841,22 +9715,57 @@
       "enwiki_4913"
     ],
     "volatility": [
-      "finlex_253568"
+      "finlex_253568",
+      "finlex_5740025",
+      "finlex_1533070"
+    ],
+    "volcker": [
+      "finlex_26200645"
+    ],
+    "volume": [
+      "finlex_1869136"
+    ],
+    "vrtx": [
+      "finlex_1913376"
+    ],
+    "vuitton": [
+      "finlex_858708"
+    ],
+    "vwap": [
+      "finlex_1869136"
     ],
     "wabash": [
       "enwiki_14849"
     ],
+    "wafer": [
+      "finlex_3168991",
+      "finlex_4841974"
+    ],
+    "wage": [
+      "finlex_3606600"
+    ],
     "wall": [
-      "finlex_c_157288638"
+      "finlex_c_157288638",
+      "finlex_26200645"
+    ],
+    "walldorf": [
+      "finlex_276773"
     ],
     "walmart": [
       "finlex_33589"
     ],
+    "walt": [
+      "finlex_37398"
+    ],
     "washington": [
+      "finlex_2339177",
       "finlex_47059276",
-      "finlex_19001"
+      "finlex_19001",
+      "finlex_178771",
+      "finlex_20563054"
     ],
     "water": [
+      "finlex_56509",
       "finlex_59570",
       "enwiki_7475"
     ],
@@ -5869,17 +9778,31 @@
       "finlex_1150532"
     ],
     "wealth": [
+      "finlex_322572",
       "finlex_11420440"
+    ],
+    "weighted": [
+      "finlex_5693885",
+      "finlex_1869136"
     ],
     "well": [
       "enwiki_5602"
     ],
+    "wells": [
+      "finlex_16597487"
+    ],
     "west": [
       "finlex_797304"
+    ],
+    "westchester": [
+      "finlex_5617513"
     ],
     "western": [
       "enwiki_10712",
       "enwiki_5473"
+    ],
+    "wfc": [
+      "finlex_16597487"
     ],
     "what": [
       "enwiki_3205"
@@ -5901,6 +9824,7 @@
       "finlex_446056"
     ],
     "whose": [
+      "finlex_1945604",
       "enwiki_10883"
     ],
     "wide": [
@@ -5917,8 +9841,20 @@
       "finlex_679379",
       "finlex_679421"
     ],
+    "williams": [
+      "finlex_2324724"
+    ],
+    "wireless": [
+      "finlex_20563054"
+    ],
     "wmt": [
       "finlex_33589"
+    ],
+    "won": [
+      "finlex_1138173"
+    ],
+    "wood": [
+      "finlex_59399"
     ],
     "woods": [
       "finlex_395888"
@@ -5926,12 +9862,19 @@
     "worked": [
       "enwiki_2729"
     ],
+    "worker": [
+      "finlex_7664801"
+    ],
     "world": [
       "finlex_1150532",
+      "finlex_1922948",
       "finlex_223968",
       "finlex_21559",
       "finlex_1100754",
+      "finlex_18998781",
+      "finlex_276773",
       "finlex_c_620902154",
+      "finlex_33873",
       "enwiki_3760",
       "enwiki_6700",
       "enwiki_5391",
@@ -5954,21 +9897,43 @@
     "wti": [
       "finlex_797304"
     ],
+    "wto": [
+      "finlex_33873"
+    ],
     "xag": [
       "finlex_3992138"
     ],
     "xau": [
       "finlex_395888",
+      "finlex_32079419",
       "finlex_411315",
       "finlex_2697304",
-      "finlex_37412"
+      "finlex_37412",
+      "finlex_19283335",
+      "finlex_13681",
+      "finlex_3606600",
+      "finlex_26818",
+      "finlex_2911169"
+    ],
+    "xdr": [
+      "finlex_28897"
     ],
     "xlf": [
+      "finlex_c_881058735",
+      "finlex_1291335",
       "finlex_27403620",
+      "finlex_30814208",
       "finlex_c_157288638",
-      "finlex_164397"
+      "finlex_22263201",
+      "finlex_164397",
+      "finlex_1184385",
+      "finlex_26200645"
+    ],
+    "xli": [
+      "finlex_5461800"
     ],
     "xlre": [
+      "finlex_2899731",
       "finlex_3481010"
     ],
     "xom": [
@@ -5976,6 +9941,9 @@
     ],
     "yellen": [
       "finlex_627769"
+    ],
+    "yellowish": [
+      "finlex_23639"
     ],
     "yield": [
       "finlex_4017931",
@@ -5985,15 +9953,23 @@
       "finlex_547742"
     ],
     "york": [
+      "finlex_885066",
+      "finlex_1171728",
       "finlex_207299",
       "finlex_74384",
       "finlex_21560",
-      "finlex_1213210"
+      "finlex_1213210",
+      "finlex_62304"
     ],
     "zea": [
       "finlex_20656228"
     ],
+    "zealand": [
+      "finlex_59399",
+      "finlex_573043"
+    ],
     "zinc": [
+      "finlex_34420",
       "enwiki_3292"
     ]
   }
